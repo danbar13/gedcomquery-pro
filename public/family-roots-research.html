@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מחקר שורשים משפחתי | פינקלשטיין–ברקאי–פיטלוק ומישקוב–גולדשטיין</title>
+  <meta name="description" content="מחקר גנאלוגי והיסטורי מעמיק על חמישה דורות של משפחות פינקלשטיין–ברקאי ופיטלוק (ליטא) ומישקוב–גולדשטיין (אוקראינה), כולל מקורות ארכיוניים, תצלומי מצבות ודפי עד." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg-obsidian: #0C0F14;
+      --surface-velvet: #141922;
+      --surface-inset: #1A212E;
+      --surface-hover: #202938;
+      --accent-gold: #D4AF6A;
+      --accent-gold-bright: #E8CA8C;
+      --accent-bronze: rgba(212, 175, 106, 0.28);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text-ivory: #F2EDE4;
+      --text-body: #D6D2C9;
+      --text-muted: #98A3B3;
+      --badge-new-bg: rgba(212, 175, 106, 0.16);
+      --badge-gen5-bg: rgba(168, 124, 52, 0.28);
+      --badge-lead-bg: rgba(120, 155, 195, 0.14);
+      --badge-lead-text: #A5C4E8;
+      --font-display: 'Frank Ruhl Libre', Georgia, serif;
+      --font-body: 'Heebo', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      background-color: var(--bg-obsidian);
+      color: var(--text-ivory);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 106, 0.10), transparent 65%),
+        radial-gradient(ellipse 60% 40% at 10% 35%, rgba(64, 92, 138, 0.07), transparent 60%),
+        var(--bg-obsidian);
+      color: var(--text-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(212, 175, 106, 0.35);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--accent-gold-bright);
+      border-bottom-color: var(--accent-gold-bright);
+      outline: none;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(12, 15, 20, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      border: none;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      box-shadow: 0 0 12px rgba(212, 175, 106, 0.7);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      border: none;
+      font-weight: 400;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-ivory);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 1rem;
+      border-radius: 8px;
+      background: rgba(212, 175, 106, 0.14);
+      border: 1px solid var(--accent-bronze);
+      color: var(--accent-gold-bright);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      background: rgba(212, 175, 106, 0.24);
+      border-color: var(--accent-gold);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      border-radius: 8px;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-ivory);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem 5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-subtitle-line {
+      color: var(--accent-gold);
+      font-size: 0.98rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 900;
+      color: var(--text-ivory);
+      line-height: 1.18;
+      margin: 0 auto 1.25rem;
+      max-width: 860px;
+    }
+
+    .hero-lead {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.8;
+    }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .metric-item {
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      border-top: 2px solid var(--accent-bronze);
+      border-radius: 10px;
+      padding: 1.2rem 1rem;
+    }
+
+    .metric-val {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent-gold-bright);
+      line-height: 1.1;
+      margin-bottom: 0.35rem;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Principle Callout */
+    .callout {
+      margin: 2.5rem auto 0;
+      max-width: 880px;
+      background: var(--surface-inset);
+      border-right: 3px solid var(--accent-gold);
+      border-radius: 8px;
+      padding: 1.15rem 1.4rem;
+      text-align: right;
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    .callout strong {
+      color: var(--text-ivory);
+    }
+
+    /* Sections */
+    section {
+      padding-top: 4rem;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--text-ivory);
+      margin: 0 0 0.4rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Surname Cards */
+    .surname-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+
+    .folio-card {
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.7rem;
+    }
+
+    .folio-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent-gold-bright);
+      margin: 0 0 0.3rem;
+    }
+
+    .folio-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .folio-card p {
+      margin: 0 0 0.85rem;
+      font-size: 0.96rem;
+    }
+
+    .folio-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Stories / Discoveries */
+    .stories-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .story-article {
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.85rem 2rem;
+    }
+
+    .story-article.featured {
+      border-color: var(--accent-bronze);
+      background: linear-gradient(160deg, rgba(212, 175, 106, 0.06), var(--surface-velvet) 45%);
+    }
+
+    .story-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-ivory);
+      margin: 0 0 0.85rem;
+      line-height: 1.35;
+    }
+
+    .story-article p {
+      margin: 0 0 0.9rem;
+      max-width: 78ch;
+      font-size: 0.98rem;
+    }
+
+    .story-article ul {
+      margin: 0.5rem 0 0.9rem;
+      padding-right: 1.3rem;
+      max-width: 78ch;
+    }
+
+    .story-article li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+
+    .stone-quote {
+      margin: 1.1rem 0;
+      background: var(--surface-inset);
+      border: 1px solid rgba(212, 175, 106, 0.22);
+      border-right: 3px solid var(--accent-gold);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: var(--text-ivory);
+      line-height: 1.65;
+    }
+
+    .stone-quote small {
+      display: block;
+      margin-top: 0.45rem;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Tree Diagram */
+    .diagram-shell {
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.5rem;
+      overflow-x: auto;
+    }
+
+    .diagram-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .mermaid {
+      display: flex;
+      justify-content: center;
+      min-width: 780px;
+    }
+
+    /* Filter Tabs + Table */
+    .filter-bar {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.4rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-ivory);
+      border-color: var(--accent-bronze);
+    }
+
+    .filter-btn.active {
+      background: rgba(212, 175, 106, 0.18);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold-bright);
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      background: var(--surface-velvet);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+      font-size: 0.93rem;
+    }
+
+    thead th {
+      text-align: right;
+      padding: 1rem 1.1rem;
+      background: var(--surface-inset);
+      color: var(--accent-gold-bright);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 1rem 1.1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .person-name {
+      font-weight: 700;
+      color: var(--text-ivory);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+
+    .badge-new {
+      background: var(--badge-new-bg);
+      color: var(--accent-gold-bright);
+      border: 1px solid rgba(212, 175, 106, 0.35);
+    }
+
+    .badge-gen5 {
+      background: var(--badge-gen5-bg);
+      color: #F8DFAA;
+      border: 1px solid rgba(212, 175, 106, 0.55);
+    }
+
+    .badge-lead {
+      background: var(--badge-lead-bg);
+      color: var(--badge-lead-text);
+      border: 1px solid rgba(165, 196, 232, 0.28);
+    }
+
+    /* Roadmap */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 2.2rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 860px) {
+      .metrics-strip { grid-template-columns: repeat(2, 1fr); }
+      .surname-grid, .roadmap-grid { grid-template-columns: 1fr; }
+      .story-article { padding: 1.35rem 1.25rem; }
+      .nav-links { display: none; }
+    }
+
+    @media print {
+      .topbar, .filter-bar { display: none !important; }
+      body, html { background: #fff !important; color: #111 !important; }
+      .folio-card, .story-article, .table-wrap, .metric-item, .callout, .stone-quote {
+        background: #fff !important;
+        color: #111 !important;
+        border-color: #ccc !important;
+      }
+      h1, h2, h3, .person-name, .story-title, .metric-val { color: #111 !important; }
+      a { color: #1a4b8c !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ארכיון השורשים · משפחת ברקאי</span>
+      </a>
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#surnames">מקורות השמות</a>
+        <a href="#discoveries">סיפורים ותגליות</a>
+        <a href="#tree">אילן 5 דורות</a>
+        <a href="#directory">לוח בני המשפחה</a>
+        <a href="#roadmap">המשך המחקר</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn-gold" href="https://gedcomquery-pro.vercel.app/" target="_blank" rel="noopener">עץ היוחסין האינטראקטיבי</a>
+        <button class="btn-ghost" onclick="window.print()" type="button">הדפסה / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-subtitle-line">מחקר שורשים משפחתי מתועד · ליטא ואוקראינה ← ארץ ישראל</div>
+      <h1>פינקלשטיין–ברקאי–פיטלוק<br />ומישקוב–גולדשטיין</h1>
+      <p class="hero-lead">
+        מסע גנאלוגי והיסטורי בן חמישה דורות המצליב את קובץ אילן היוחסין המשפחתי עם ארכיון יד ושם,
+        חברות קדישא ותצלומי מצבות, ארכיון מוזיאון הפלמ״ח, ארכיון אליהו צ׳ריקובר (יליזבטגרד 1919)
+        ופנקסי בוגרים מארץ ישראל של שנות ה-20.
+      </p>
+
+      <div class="metrics-strip">
+        <div class="metric-item">
+          <div class="metric-val">5 דורות</div>
+          <div class="metric-label">עד אמצע המאה ה-19 בשני הצדדים</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">+26</div>
+          <div class="metric-label">קרובי משפחה חדשים ומאומתים</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">15</div>
+          <div class="metric-label">מקורות ארכיוניים והיסטוריים</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">190</div>
+          <div class="metric-label">בני משפחה בעץ ה-GEDCOM המעודכן</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>עקרון הדיוק והשקיפות:</strong> כל אדם וכל פרט בדוח זה מלווים במקור מפורש — אילן המשפחה, תצלום מצבה,
+        דף עד ביד ושם או רשומה ארכיונית. קצות חוט שטרם אומתו סופית מסומנים במפורש ככאלה ואינם מעורבבים עם העובדות המאומתות.
+      </div>
+    </section>
+
+    <!-- PART 1: SURNAMES -->
+    <section id="surnames">
+      <div class="section-header">
+        <h2>חלק א׳: מקורות שמות המשפחה ומשמעותם</h2>
+        <p>לשון, היסטוריה ואונומסטיקה יהודית (לפי מחקרי ד״ר אלכסנדר ביידר, המילון לשמות משפחה יהודיים באימפריה הרוסית)</p>
+      </div>
+
+      <div class="surname-grid">
+        <article class="folio-card">
+          <h3>פינקלשטיין ← ברקאי</h3>
+          <div class="folio-meta">צד האב · קובנה, ליטא ← נווה שאנן, תל אביב</div>
+          <p>
+            <strong>פינקלשטיין (Finkelstein)</strong> הוא שם אשכנזי קלאסי מקטגוריית <em>השמות הקישוטיים</em> (Ornamental),
+            המורכב מגרמנית ויידיש: <strong>Finkel</strong> (ניצוץ, הבזק אור) + <strong>Stein</strong> (אבן).
+            בגרמנית היסטורית <em>Fünkelstein</em> היה שמו של מינרל הפיריט או אבן צור המפיקה ניצוצות.
+          </p>
+          <p>
+            <strong>העברות ל״ברקאי״:</strong> המילה מופיעה ב<strong>תלמוד הבבלי, מסכת יומא (כ״ח ע״ב)</strong>
+            בתיאור הצופים בבית המקדש הממתינים להברקת האור הראשון של השחר: <em>״ברק ברקאי״ / ״עלה ברקאי״</em> — כוכב השחר.
+            המעבר מאבן-ניצוץ ל״ברקאי״ הוא עברות משמעות פיוטי ומופתי המשמר את ניצוץ האור.
+          </p>
+        </article>
+
+        <article class="folio-card">
+          <h3>פיטלוק (Pitluk / Pitlok)</h3>
+          <div class="folio-meta">שם נעורי סבתא טובה · וירבאלן ווילקובישק, ליטא</div>
+          <p>
+            שם משפחה יהודי-ליטאי נדיר במיוחד שנחשף לראשונה מצילום מצבתה של סבתא טובה בקריית שאול
+            (<em>״טובה ברקאי לבית פיטלוק מליטא״</em>). נדירות השם אפשרה לפרוץ מיד שניים ושלושה דורות אחורה
+            עד ל<strong>שמואל וצירל פיטלוק</strong> במאה ה-19.
+          </p>
+          <p>
+            משפחתו של <strong>אלחנן דב פיטלוק</strong> התגוררה בעיירת הגבול <strong>וירבאלן (Virbalis / Wierzbołowo)</strong>
+            ובמחוז <strong>וילקובישק</strong> שבפלך סובאלקי, ליטא — לאורך מסילת הרכבת ההיסטורית קובנה–ברלין.
+          </p>
+        </article>
+
+        <article class="folio-card">
+          <h3>מישקוב / משקוב (Mishkov / Meshkov)</h3>
+          <div class="folio-meta">צד האם · יליזבטגרד (קרופיבניצקי), אוקראינה ← חיפה</div>
+          <p>
+            שורש סלאבי מובהק: <strong>Мешок (Meshok)</strong> — ״שק״ (שק קמח/תבואה או שק מטבעות), בצירוף סיומת השייכות הסלאבית
+            <strong>-ov</strong>. השם עשוי לנבוע מעיסוק (סוחר תבואה או טוחן), מכינוי עממי לאדם אמיד, או בהשפעת ההגייה האוקראינית
+            מכינוי החיבה של השם משה (<em>מושקו / מישקו</em>).
+          </p>
+          <p>
+            שם המשפחה <strong>מישקוב</strong> (בניגוד ל<em>מישקובסקי</em>) נדיר מאוד בארץ ישראל של שנות ה-20–40 — מה שאיפשר
+            לאתר את עקבות המשפחה גם ברשימות פוגרום יליזבטגרד (1919) וגם בפנקס הבוגרים בחיפה (1928).
+          </p>
+        </article>
+
+        <article class="folio-card">
+          <h3>גולדשטיין (Goldstein)</h3>
+          <div class="folio-meta">שם נעורי סבתא בתיה · פלך קייב, אוקראינה ← חיפה</div>
+          <p>
+            שם אשכנזי קישוטי (<em>Gold</em> = זהב, <em>Stein</em> = אבן) שהשתרש בגליציה החל מ-1787 ובאוקראינה של האימפריה הרוסית במאה ה-19.
+            בניגוד למיתוס עממי נפוץ, מחקרי ביידר מראים ששמות אלו לא בהכרח נקנו בכסף רב, אלא נבחרו לעיתים קרובות על ידי המשפחות או הוענקו בידי ועדות רישום מקומיות.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PART 2: STORIES & DISCOVERIES -->
+    <section id="discoveries">
+      <div class="section-header">
+        <h2>חלק ב׳: סיפורים ותגליות שנחשפו בארכיונים</h2>
+        <p>שבע פריצות דרך מתועדות שמחברות את הסיפור המשפחתי אל ההיסטוריה היהודית והישראלית</p>
+      </div>
+
+      <div class="stories-stack">
+        <article class="story-article featured">
+          <h3 class="story-title">1. דפי העד של אבא יהודה ביד ושם ומצבות קריית שאול ונחלת יצחק — חמישה דורות בצד האב!</h3>
+          <p>
+            תצלומי המצבות של סבא נפתלי וסבתא טובה בקריית שאול (<code>gravez.me</code>) פתחו את השער ל<strong>שבעה דפי עד שמילא אבא יהודה ברקאי (פינקלשטיין) עצמו ביד ושם</strong>,
+            ולצדם דפי העד של שתי אחיותיה של סבתא טובה — <strong>לאה דרור (סלובודה)</strong> ו<strong>שרה אביטל</strong>.
+          </p>
+          <div class="stone-quote">
+            ״פ״נ בעלי אבינו וסבנו היקר באדם נפתלי ב״ר יהודה ברקאי (פינקלשטין) מליטא, נפטר ט׳ בניסן תשי״ח, בן נ״ו לחייו״
+            <small>מצבת סבא נפתלי ברקאי (1902–1958), קריית שאול — חשפה שאביו היה <strong>יהודה ראובן פינקלשטיין</strong> (ועל שמו נקרא אבא יהודה ב-1925!)</small>
+          </div>
+          <div class="stone-quote">
+            ״פ״נ יקירתנו טובה ברקאי לבית פיטלוק מליטא, נפ׳ כ״ד תמוז תשמ״ט, בשנת פ״ד לחייה״
+            <small>מצבת סבתא טובה ברקאי (1905–1989), קריית שאול — חשפה את שם נעוריה הנדיר <strong>פיטלוק</strong> ואת הוריה <strong>אלחנן דב ובלומה פיטלוק</strong></small>
+          </div>
+          <ul>
+            <li><strong>העלייה שחסכה חיים:</strong> מתוך ספרו האוטוביוגרפי של יהודה ברקאי, <em>״לא אישי בלבד״</em> (משרד הביטחון, 2004), עולה כי סבא נפתלי החליט לעזוב את המצב הכלכלי המבוסס בליטא ולעלות ארצה מתוך תחושת אסון מתקרב — וכך הציל את משפחתו מהשואה. הם התיישבו ב<strong>נווה שאנן בתל אביב</strong>.</li>
+            <li><strong>הנספים במשפחת פינקלשטיין (קובנה):</strong> אחיו של סבא נפתלי, <strong>משה פינקלשטיין</strong> (יליד 16.02.1893, מנהל חשבונות בקובנה, בן יהודה ודבורה) ואשתו <strong>גניה</strong> (בת 42) — נרצחו בשואה בקובנה. הוריהם <strong>יהודה ראובן ודבורה</strong> נפטרו ככל הנראה לפני השואה (יהודה ראובן לפני יוני 1925).</li>
+            <li><strong>הורי סבתא טובה עלו ארצה וניצלו:</strong> <strong>אלחנן דב פיטלוק (בן שמואל וצירל/גלי)</strong> ו<strong>בלומה פיטלוק (בת יעקב אריה)</strong> עלו מוירבאלן לארץ ישראל לפני 1939, ושניהם טמונים בבית העלמין <strong>נחלת יצחק</strong> (בלומה נפטרה ב-25.1.1939; אלחנן דב ב-7.1.1947).</li>
+            <li><strong>הנספים והשורדות במשפחת פיטלוק:</strong> אחיה של סבתא טובה, <strong>יוסף פיטלוק</strong> (יליד 1899 בוירבאלן), אשתו <strong>מרים לבית ברנשטיין</strong> ובנם <strong>צבי הירשלה</strong> (בן 14) נרצחו בשואה ב-1941, וכן דודתם <strong>ריבה רויזמן לבית פיטלוק</strong> (אחות אלחנן דב), בעלה ישראל ובנם זלמן מנויורשטאדט/קובנה. שתי אחיותיה של טובה שרדו ועלו ארצה: <strong>לאה דרור (סלובודה, 1907–1970)</strong> ובעלה <strong>שמואל דרור (סלובודה, ~1902–1977)</strong> הטמונים יחד בחולון; ו<strong>שרה אביטל (1908–1994)</strong> ובעלה <strong>יצחק אביטל לבית קפליץ/קפלין (1901–1994)</strong> הטמונים יחד בקריית שאול.</li>
+          </ul>
+        </article>
+
+        <article class="story-article featured">
+          <h3 class="story-title">2. ארכיון צ׳ריקובר (15 במאי 1919): אברהם מישקוב (דור 5) והיום המדויק של הפוגרום ביליזבטגרד</h3>
+          <p>
+            בחיפוש ארכיוני ברוסית אחר <code>Мишков</code> בעיר <code>Елисаветград</code> (יליזבטגרד, כיום קרופיבניצקי באוקראינה)
+            אותרה רשומת מקור ראשונית מתוך <strong>ארכיון אליהו צ׳ריקובר</strong> (הוועדה ההיסטורית לחקר הפוגרומים / YIVO),
+            שנערכה על בסיס פנקסי חברה קדישא ובתי החולים של יליזבטגרד מיד לאחר <strong>פוגרום האטאמאן גריגורייב</strong>:
+          </p>
+          <div class="stone-quote">
+            Мишков, Иосиф Абрамович (55 лет) — убит 15 мая 1919, Елисаветград<br />
+            Мишкова, Рива Иосифовна (19 лет) — убита 15 мая 1919, Елисаветград
+            <small>יוסף בן אברהם מישקוב (יליד ~1864, בן 55) ובתו רבקה/ריבה (ילידת ~1900, בת 19) נרצחו ב-15 במאי 1919 — וחשפו את דור 5: <strong>אברהם מישקוב</strong>!</small>
+          </div>
+          <p>
+            רשומה זו מדייקת את המסורת המשפחתית שבעץ (שבה נרשם ״בין 1920 ל-1921״) לתאריך המדויק של פוגרום גריגורייב — <strong>15 במאי 1919</strong> —
+            שבו נרצחו למעלה מ-1,500 יהודים תוך ימים ספורים, ובעקבותיו עלו הילדים השורדים (דב, זהבה, ברכה ויעקב) ארצה בעלייה השלישית.
+          </p>
+        </article>
+
+        <article class="story-article">
+          <h3 class="story-title">3. הדוד-רבא ממייסדי ״בר גיורא״ ו״השומר״ — יצחק נדב וזהבה מישקוב</h3>
+          <p>
+            אחותו של סבא דב, <strong>זהבה מישקוב (1901–1989)</strong>, נישאה בשנת 1923 ל<strong>יצחק נדב (1890–1963)</strong> —
+            אחת הדמויות המיתולוגיות של העלייה השנייה: ממייסדי ארגוני <strong>״בר גיורא״</strong> ו<strong>״השומר״</strong>,
+            חבר קומונת הסתתים בירושלים, ממקימי מרחביה ותל עדשים, האיש שטבע את הסיסמה <em>״דע את אויבך״</em> ולימים הספק המרכזי
+            של חומרי נפץ עבור ארגון ה״הגנה״. אביו <strong>שלום נדב</strong> עלה מתימן ב-1881 (״אעלה בתמר״) ואמו <strong>סולטנה ברוך</strong> עלתה מאלג׳יר.
+            מן התיעוד התגלה גם בנם <strong>יגאל נדב</strong> (אחיה של מלכה פדני, שלא הופיע בעץ).
+          </p>
+        </article>
+
+        <article class="story-article">
+          <h3 class="story-title">4. יעקב מישקוב — השומר של אחוזה, פיגוע אל-קסאם (1932), בלהה ליניאל ובנם אורי שדה</h3>
+          <p>
+            אחיו של סבא דב, <strong>יעקב מישקוב</strong>, שימש כ<strong>שומר בשכונת ״אחוזה״</strong> על הכרמל בחיפה.
+            <strong>בליל 4 בינואר 1932</strong> זרקה חוליית הטרור של <strong>עז א-דין אל-קסאם</strong> פצצת ברזל לעבר ביתו באחוזה (ללא נפגעים, נותקו קווי הטלפון).
+          </p>
+          <p>
+            אשתו, שבעץ הופיעה רק כ״בלה, נפטרה 1937 בלידה״, זוהתה דרך ארכיון קהילת צ׳ורטקוב כ<strong>בלהה (בילצ׳ה) לבית ליניאל</strong>.
+            התינוק שנולד לה ב-1937 שרד וגדל — <strong>אורי שדה</strong> (בן דוד ראשון של אמא חיה שלא הופיע בעץ; לאורי וליעל שלוש בנות: סמדר, ענבל ולימור).
+            אשתו האחרת של יעקב, <strong>דינה מישקוב בת נח</strong>, טמונה בבית העלמין שדה יהושע בחיפה.
+          </p>
+        </article>
+
+        <article class="story-article">
+          <h3 class="story-title">5. אמא חיה ואבא יהודה בפלמ״ח, בצופים ובחיפה של שנות ה-20</h3>
+          <p>
+            בארכיון <strong>מוזיאון הפלמ״ח</strong> שמורה הביוגרפיה של אמא <strong>חיה ברקאי (לבית מישקוב)</strong>: נולדה בחיפה (15.11.1925)
+            לדב מישקוב (יליד יליזבטגרד) ולבתיה גולדשטיין (ילידת פלך קייב), שניהם מתועדים ב<strong>פנקס הבוגרים בחיפה 1928</strong> כתושבי הר הכרמל.
+            חיה למדה בריאלי, הייתה מדריכה בשבט ״משוטטי הכרמל״, התגייסה לפלמ״ח (פלוגה ד׳, 1943–1945) והשתתפה בהתנגדות לחיפוש הבריטי ברמת הכובש בנובמבר 1943.
+          </p>
+          <p>
+            בשנת 1947 נישאה ל<strong>יהודה ברקאי</strong> (פלמ״ח פלוגה א׳ 1943, ממייסדי <strong>קיבוץ בארי</strong> ו<strong>הנח״ל</strong>,
+            הנציב הכללי והבינלאומי של תנועת הצופים, זוכה <strong>אות זאב הארד</strong> 1971, מזכיר תיאטרון ״הבימה״ ומנכ״ל ״הארגז״).
+          </p>
+        </article>
+
+        <article class="story-article">
+          <h3 class="story-title">6. משפחת בתיה גולדשטיין (פלך קייב ← חיפה וארה״ב) וגורלו של שייקה</h3>
+          <ul>
+            <li><strong>חיפה של שנות ה-20:</strong> לצד בתיה ודב מישקוב התיישבו בחיפה גם אחותה <strong>רחל ״אוקה״ פיקס</strong> (בעלה פליק/פליקס פיקס; בנם <strong>דני יציב</strong> עברת מ-Fix ליציב!) וגם גיסתה <strong>רחל בהגון בת משה</strong> (אשת צבי גולדשטיין, רחוב בית העם בהדר הכרמל) — כולן בפנקס הבוגרים בחיפה 1928.</li>
+            <li><strong>לייזר גולדשטיין (נהרג במלה״ע ה-1):</strong> קצה חוט ארכיוני חזק בארכיון הצבא הרוסי (<code>gwar.mil.ru</code>) מצביע על <strong>Лейзер Гольдштейн</strong> יליד <strong>העיירה שפולה (Шпола), פלך קייב</strong> (כ-100 ק״מ בלבד מצפון ליליזבטגרד!), שנעדר בקרב ב-11 בנובמבר 1914 (דורש אימות שם האב).</li>
+            <li><strong>שייקה גולדשטיין:</strong> לפי העדות המשפחתית, כשבתיה עלתה ארצה בתנועת ״החלוץ״ נשאר שייקה כילד קטן (יליד ~1908–1917) אצל קרובי משפחה באוקראינה. סרקנו ישירות את יד ושם, ארכיון המדינה ו-<code>pamyat-naroda.ru</code> ללא התאמה ודאית תחת שמו — ייתכן שנרשם בשם רוסי אחר או תחת שם המשפחה של הקרובים שגידלו אותו, או שנספה בשואה באוקראינה ב-1941.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PART 3: 5-GEN VISUAL TREE -->
+    <section id="tree">
+      <div class="section-header">
+        <h2>חלק ג׳: אילן היוחסין — 5 דורות משני הצדדים</h2>
+        <p>מסומנים בכוכב (⭐) הקרובים החדשים שנחשפו ואומתו במחקר זה והוכנסו לקובץ ה-GEDCOM</p>
+      </div>
+
+      <div class="diagram-shell">
+        <div class="diagram-note">ניתן לגלול אופקית במסכים צרים · לחצו על ״עץ היוחסין האינטראקטיבי״ למעלה לצפייה בכל 190 בני המשפחה.</div>
+        <div class="mermaid">
+flowchart TD
+    subgraph Paternal_Fink["צד האב: פינקלשטיין ← ברקאי (קובנה, ליטא)"]
+        YRF["⭐ יהודה ראובן פינקלשטיין<br/>נפטר לפני 1925, ליטא"]
+        DF["⭐ דבורה פינקלשטיין"]
+        YRF --- DF
+        NF["נפתלי ברקאי (פינקלשטין)<br/>~1902 ליטא – 1958 קריית שאול"]
+        MF["⭐ משה פינקלשטיין (1893–שואה)<br/>ואשתו גניה · קובנה"]
+        YRF --> NF
+        YRF --> MF
+    end
+
+    subgraph Paternal_Pitluk["צד האב: פיטלוק (וירבאלן / וילקובישק, ליטא)"]
+        SP["⭐⭐ שמואל פיטלוק · דור 5"]
+        TP5["⭐⭐ צירל / גלי פיטלוק · דור 5"]
+        SP --- TP5
+        YA["⭐⭐ יעקב אריה · דור 5"]
+        EDP["⭐ אלחנן דב פיטלוק<br/>נפטר 1947 נחלת יצחק"]
+        RP["⭐ ריבה רויזמן (פיטלוק)<br/>ישראל וזלמן רויזמן · שואה"]
+        BP["⭐ בלומה פיטלוק<br/>נפטרה 1939 נחלת יצחק"]
+        SP --> EDP
+        SP --> RP
+        YA --> BP
+        EDP --- BP
+        TF["טובה ברקאי לבית פיטלוק<br/>~1905 – 1989 קריית שאול"]
+        YP["⭐ יוסף פיטלוק (1899–1941)<br/>מרים ברנשטיין וצבי הירשלה"]
+        LD["⭐ לאה דרור (1907–1970)<br/>ושמואל דרור סלובודה · חולון"]
+        SA["⭐ שרה אביטל (1908–1994)<br/>ויצחק אביטל קפלין · קריית שאול"]
+        EDP --> TF
+        EDP --> YP
+        EDP --> LD
+        EDP --> SA
+    end
+
+    NF --- TF
+    YB["יהודה ברקאי (פינקלשטיין)<br/>1925 ליטא – 2007 ירקון"]
+    SF["שולה פינקלשטיין<br/>ופנחס סורוקר"]
+    NF --> YB
+    NF --> SF
+
+    subgraph Maternal_Mishkov["צד האם: מישקוב (יליזבטגרד, אוקראינה)"]
+        AM["⭐⭐ אברהם מישקוב · דור 5<br/>יליזבטגרד, המאה ה-19"]
+        YM["יוסף בן אברהם מישקוב<br/>~1864 – 15.5.1919 פוגרום"]
+        MM["מלכה מישקוב<br/>נרצחה בפוגרום"]
+        AM --> YM
+        YM --- MM
+        DM["דב מישקוב · חיפה 1928"]
+        BM["ברכה מישקוב (1899–1959)"]
+        RM["רבקה מישקוב (~1900–15.5.1919)"]
+        ZM["זהבה מישקוב (1901–1989)<br/>ויצחק נדב (השומר) + ⭐ יגאל נדב"]
+        YaM["יעקב מישקוב (שומר אחוזה)<br/>ובלהה ליניאל + ⭐ אורי שדה"]
+        YM --> DM
+        YM --> BM
+        YM --> RM
+        YM --> ZM
+        YM --> YaM
+    end
+
+    subgraph Maternal_Goldstein["צד האם: גולדשטיין (פלך קייב, אוקראינה)"]
+        ZG["זאב גולדשטיין"]
+        CG["חיה גולדשטיין"]
+        ZG --- CG
+        BG["בתיה גולדשטיין (מישקוב)<br/>חוף הכרמל חיפה"]
+        LG["לייזר גולדשטיין · נהרג מלה״ע ה-1"]
+        TG["צבי גולדשטיין + רחל בהגון"]
+        RO["רחל אוקה פיקס · חיפה 1928"]
+        ChG["חינה גולדשטיין + סמואל לפסקי"]
+        ShG["שיקה גולדשטיין · נשאר באוקראינה"]
+        ZG --> BG
+        ZG --> LG
+        ZG --> TG
+        ZG --> RO
+        ZG --> ChG
+        ZG --> ShG
+    end
+
+    DM --- BG
+    CB["חיה ברקאי (מישקוב)<br/>1925 חיפה – 2016 גלעד"]
+    DM --> CB
+    YB --- CB
+    DB["הדס · דפנה · דן ברקאי"]
+    YB --> DB
+    CB --> DB
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4: DETAILED DIRECTORY -->
+    <section id="directory">
+      <div class="section-header">
+        <h2>חלק ד׳: לוח בני המשפחה המפורט — קרבה, תיעוד ומקורות</h2>
+        <p>סננו לפי ענף משפחתי ועיינו ישירות בקישורים למצבות ולדפי העד</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="סינון לפי ענף משפחתי">
+        <button class="filter-btn active" data-filter="all" type="button">כל הענפים</button>
+        <button class="filter-btn" data-filter="finkelstein" type="button">פינקלשטיין–ברקאי (ליטא)</button>
+        <button class="filter-btn" data-filter="pitluk" type="button">פיטלוק (וירבאלן, ליטא)</button>
+        <button class="filter-btn" data-filter="mishkov" type="button">מישקוב (יליזבטגרד, אוקראינה)</button>
+        <button class="filter-btn" data-filter="goldstein" type="button">גולדשטיין (פלך קייב, אוקראינה)</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 22%;">שם ומעמד</th>
+              <th style="width: 18%;">קרבה באילן</th>
+              <th style="width: 38%;">פרטים מתועדים ותגליות</th>
+              <th style="width: 22%;">מקורות מאומתים</th>
+            </tr>
+          </thead>
+          <tbody id="relativesBody">
+            <!-- FINKELSTEIN -->
+            <tr data-branch="finkelstein">
+              <td><span class="person-name">יהודה ברקאי (פינקלשטיין)</span></td>
+              <td>אבא (1925–2007)</td>
+              <td>נולד 11.6.1925 בליטא, גדל בנווה שאנן ת״א. פלמ״ח (פלוגה א׳), ממייסדי קיבוץ בארי והנח״ל, נציב תנועת הצופים (אות זאב הארד 1971), מזכיר הבימה, מנכ״ל הארגז, מחבר <em>״לא אישי בלבד״</em> (2004). מילא 7 דפי עד ביד ושם.</td>
+              <td>GEDCOM · BillionGraves · <a href="https://collections.yadvashem.org/en/names/13470342" target="_blank" rel="noopener">יד ושם</a> · ארכיון הפלמ״ח</td>
+            </tr>
+            <tr data-branch="finkelstein">
+              <td><span class="person-name">נפתלי ברקאי (פינקלשטין)</span></td>
+              <td>סבא מצד אבא</td>
+              <td>בן יהודה ראובן ודבורה. נולד ~1901–1902 בליטא, העלה את משפחתו לפני השואה לנווה שאנן ת״א. נפטר 30.3.1958 (ט׳ בניסן תשי״ח, בן 56). קבור בקריית שאול, גוש 10 אזור 4 שורה 21 מקום 10.</td>
+              <td><a href="https://gravez.me/deceased/33239E80-674A-4225-9CCE-0E27CD351F91" target="_blank" rel="noopener">מצבה ב-GraveZ</a> · ״לא אישי בלבד״</td>
+            </tr>
+            <tr data-branch="finkelstein">
+              <td><span class="person-name">יהודה ראובן ודבורה פינקלשטיין</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>סבא-רבא וסבתא-רבא (הורי נפתלי)</td>
+              <td>ילידי ליטא. אבא יהודה נקרא על שם סבו יהודה ראובן (שנפטר ככל הנראה לפני יוני 1925). הוריהם של נפתלי ומשה.</td>
+              <td><a href="https://gravez.me/deceased/33239E80-674A-4225-9CCE-0E27CD351F91" target="_blank" rel="noopener">מצבת נפתלי</a> · <a href="https://collections.yadvashem.org/en/names/13470342" target="_blank" rel="noopener">יד ושם 13470342</a></td>
+            </tr>
+            <tr data-branch="finkelstein">
+              <td><span class="person-name">משה וגניה פינקלשטיין</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>דוד-רבא ודודת-רבא (אחי נפתלי ואשתו)</td>
+              <td>משה נולד 16.2.1893 (מפקדי קובנה 1920/1941), מנהל חשבונות בקובנה. הוא ואשתו גניה (בת 42) נרצחו בשואה בקובנה.</td>
+              <td>דפי עד של יהודה ברקאי: <a href="https://collections.yadvashem.org/en/names/13470342" target="_blank" rel="noopener">משה</a> · <a href="https://collections.yadvashem.org/en/names/997314" target="_blank" rel="noopener">גניה</a></td>
+            </tr>
+
+            <!-- PITLUK -->
+            <tr data-branch="pitluk">
+              <td><span class="person-name">טובה ברקאי (לבית פיטלוק)</span></td>
+              <td>סבתא מצד אבא</td>
+              <td>בת אלחנן דב ובלומה פיטלוק, מוירבאלן/וילקובישק, ליטא. נולדה ~1905–1906, נפטרה 27.7.1989 (כ״ד תמוז תשמ״ט, בת 84). קבורה בקריית שאול, גוש 23 אזור 1 שורה 18 מקום 34.</td>
+              <td><a href="https://gravez.me/deceased/8BF2142B-6C49-4744-B0C8-02C6FEFDDE66" target="_blank" rel="noopener">מצבה ב-GraveZ</a> · GEDCOM</td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">אלחנן דב ובלומה פיטלוק</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>סבא-רבא וסבתא-רבא (הורי טובה)</td>
+              <td>מוירבאלן/וילקובישק — עלו ארצה לפני 1939 וניצלו! בלומה (בת יעקב אריה) נפטרה 25.1.1939; אלחנן דב (בן שמואל) נפטר 7.1.1947. שניהם קבורים בנחלת יצחק, ת״א.</td>
+              <td><a href="https://gravez.me/deceased/44E04223-6616-4464-847F-3CAF0FBD1EC2" target="_blank" rel="noopener">אלחנן דב</a> · <a href="https://gravez.me/deceased/701D6A01-BE61-41BB-A694-614ED476F635" target="_blank" rel="noopener">בלומה (GraveZ)</a></td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">שמואל וצירל (גלי) פיטלוק · יעקב אריה</span><span class="badge badge-gen5">דור 5 חדש!</span></td>
+              <td>סבים-רבים-רבים וסבתא-רבא-רבא</td>
+              <td>אמצע המאה ה-19 בליטא. שמואל וצירל הם הורי אלחנן דב ואחותו ריבה רויזמן; יעקב אריה הוא אביה של בלומה.</td>
+              <td>מצבות נחלת יצחק · <a href="https://collections.yadvashem.org/en/names/475345" target="_blank" rel="noopener">יד ושם 475345</a></td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">ריבה (פיטלוק) וישראל רויזמן + זלמן</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>אחות אלחנן דב, בעלה ובנם</td>
+              <td>ריבה (~1879, בת שמואל וצירל) ובעלה ישראל רויזמן (בעל חנות בנויורשטאדט, ליטא) ובנם זלמן (בן 45, קובנה) — נרצחו כולם בשואה.</td>
+              <td>דפי עד של לאה דרור: <a href="https://collections.yadvashem.org/en/names/475345" target="_blank" rel="noopener">ריבה</a> · <a href="https://collections.yadvashem.org/en/names/558947" target="_blank" rel="noopener">ישראל</a> · <a href="https://collections.yadvashem.org/en/names/558937" target="_blank" rel="noopener">זלמן</a></td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">יוסף, מרים (ברנשטיין) וצבי הירשלה פיטלוק</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>אחי סבתא טובה, אשתו ובנם</td>
+              <td>יוסף (1899 וירבאלן, סוחר בווילקובישק), אשתו מרים בת צבי ברנשטיין (1899) ובנם צבי הירשלה (בן 14) — נרצחו בשואה ב-1941.</td>
+              <td><a href="https://collections.yadvashem.org/en/names/13502598" target="_blank" rel="noopener">יוסף</a> · <a href="https://collections.yadvashem.org/en/names/381953" target="_blank" rel="noopener">מרים</a> · <a href="https://collections.yadvashem.org/en/names/13771679" target="_blank" rel="noopener">צבי (יד ושם)</a></td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">לאה ושמואל דרור (סלובודה)</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>אחות סבתא טובה ובעלה</td>
+              <td>לאה (~1907 וירבאלן – 19.2.1970) ושמואל בן שמריהו סלובודה (~1902 וירבאלן – 27.2.1977). קבורים זה לצד זו בחולון, גוש 13 אזור 6 שורה 12 מקומות 8–9.</td>
+              <td><a href="https://gravez.me/deceased/D38D758E-9DD1-48C2-9302-E5E1A6A0F497" target="_blank" rel="noopener">לאה</a> · <a href="https://gravez.me/deceased/97635F35-6028-46E9-A30C-D31BD769E9FF" target="_blank" rel="noopener">שמואל (GraveZ)</a></td>
+            </tr>
+            <tr data-branch="pitluk">
+              <td><span class="person-name">שרה ויצחק אביטל (קפליץ/קפלין)</span><span class="badge badge-new">חדש בעץ</span></td>
+              <td>אחות סבתא טובה ובעלה</td>
+              <td>שרה (1.2.1908 – 31.1.1994) ויצחק בן נפתלי הרץ ואלטה חנה פרידה קפליץ/קפלין (17.8.1901 קובנה – 25.4.1994). קבורים יחד בקריית שאול, גוש 21 אזור 1 שורה 32 מקומות 11–12.</td>
+              <td><a href="https://gravez.me/deceased/05242A4D-3368-4A4B-A898-60311E6A2C48" target="_blank" rel="noopener">שרה</a> · <a href="https://gravez.me/deceased/E342584C-9DD6-4ECE-A756-29ADB4314C9B" target="_blank" rel="noopener">יצחק (GraveZ)</a> · <a href="https://collections.yadvashem.org/en/names/1248059" target="_blank" rel="noopener">יד ושם</a></td>
+            </tr>
+
+            <!-- MISHKOV -->
+            <tr data-branch="mishkov">
+              <td><span class="person-name">חיה ברקאי (לבית מישקוב)</span></td>
+              <td>אמא (1925–2016)</td>
+              <td>נולדה 15.11.1925 בחיפה, בוגרת הריאלי ומדריכה בשבט משוטטי הכרמל, לוחמת פלמ״ח (פלוגה ד׳, רמת הכובש/מעוז חיים). נישאה ליהודה ב-1947. נפטרה 6.12.2016 בקיבוץ גלעד.</td>
+              <td>GEDCOM · ארכיון מוזיאון הפלמ״ח (<code>palmach.org.il</code>)</td>
+            </tr>
+            <tr data-branch="mishkov">
+              <td><span class="person-name">דב מישקוב</span></td>
+              <td>סבא מצד אמא</td>
+              <td>יליד יליזבטגרד (קרופיבניצקי), אוקראינה. עלה בעלייה השלישית והתיישב באזור הר הכרמל בחיפה (מתועד ב-1928 כ״דב מישקוב בן יוסף״). אבי חיה והתאומות זיוה ואראלה (אראלה מישקוב בן-יוסף, נפטרה בגיל 90, תל רגב).</td>
+              <td>פנקס בוגרים חיפה 1928 (עיל״ם) · ארכיון הפלמ״ח · חברה קדישא חיפה</td>
+            </tr>
+            <tr data-branch="mishkov">
+              <td><span class="person-name">אברהם מישקוב</span><span class="badge badge-gen5">דור 5 חדש!</span></td>
+              <td>סבא-רבא-רבא (אבי יוסף מישקוב)</td>
+              <td>חי בפלך חרסון / יליזבטגרד במאה ה-19. זוהה מתוך שם האב הרוסי (<em>Абрамович</em>) של בנו יוסף ברשימת חללי הפוגרום ב-1919.</td>
+              <td>ארכיון אליהו צ׳ריקובר (YIVO), יליזבטגרד 1919</td>
+            </tr>
+            <tr data-branch="mishkov">
+              <td><span class="person-name">יוסף, מלכה ורבקה מישקוב</span></td>
+              <td>סבא-רבא, סבתא-רבא ודודת-רבא</td>
+              <td>יוסף בן אברהם (יליד ~1864, בן 55), אשתו מלכה ובתם רבקה/ריבה (ילידת ~1900, בת 19) נרצחו ב<strong>15 במאי 1919</strong> בפוגרום גריגורייב ביליזבטגרד.</td>
+              <td>ארכיון צ׳ריקובר (רשימות ח״ק ובתי החולים של יליזבטגרד) · GEDCOM</td>
+            </tr>
+            <tr data-branch="mishkov">
+              <td><span class="person-name">זהבה מישקוב (1901–1989) ויצחק נדב (1890–1963) + יגאל נדב</span><span class="badge badge-new">יגאל חדש בעץ</span></td>
+              <td>אחות סבא דב, בעלה ובנם</td>
+              <td>נישאו ב-1923. יצחק נדב (בן שלום מתימן וסולטנה מאלג׳יר) — ממייסדי ״בר גיורא״ ו״השומר״ וספק חומרי הנפץ של ה״הגנה״. ילדיהם: מלכה (פדני) ויגאל נדב.</td>
+              <td>ויקיפדיה · אנציקלופדיה תדהר · הספרייה הלאומית</td>
+            </tr>
+            <tr data-branch="mishkov">
+              <td><span class="person-name">יעקב מישקוב, בלהה ליניאל + אורי שדה (ומשפחתו)</span><span class="badge badge-new">אורי ומשפחתו חדשים</span></td>
+              <td>אחי סבא דב, אשתו ובנם</td>
+              <td>יעקב שימש שומר באחוזה (חיפה) ושרד פיגוע פצצה של אל-קסאם ב-4.1.1932. אשתו בלהה (בילצ׳ה) ליניאל מצ׳ורטקוב נפטרה בלידת בנם <strong>אורי שדה</strong> (1937; אשתו יעל ובנותיהם סמדר, ענבל ולימור). אשתו דינה בת נח קבורה בשדה יהושע.</td>
+              <td>קהילת צ׳ורטקוב (<code>czortkow.org.il</code>) · ח״ק חיפה · תיעוד היסטורי 1932</td>
+            </tr>
+
+            <!-- GOLDSTEIN -->
+            <tr data-branch="goldstein">
+              <td><span class="person-name">בתיה מישקוב (לבית גולדשטיין)</span></td>
+              <td>סבתא מצד אמא</td>
+              <td>בת זאב וחיה גולדשטיין, ילידת פלך קייב. עלתה ארצה במסגרת תנועת ״החלוץ״, התיישבה עם דב בהר הכרמל (1928). קבורה בבית העלמין חוף הכרמל, חלקה ד׳ שורה 42 מקום 47.</td>
+              <td>חברה קדישא חיפה · עיל״ם 1928 · ארכיון הפלמ״ח</td>
+            </tr>
+            <tr data-branch="goldstein">
+              <td><span class="person-name">זאב וחיה גולדשטיין</span></td>
+              <td>סבא-רבא וסבתא-רבא (הורי בתיה)</td>
+              <td>תושבי פלך קייב, אוקראינה. אמא חיה נקראה על שם סבתה חיה. הוריהם של בתיה, לייזר, צבי, רחל אוקה, חינה ושיקה.</td>
+              <td>GEDCOM · ח״ק חיפה (״בת זאב״) · ארכיון הפלמ״ח</td>
+            </tr>
+            <tr data-branch="goldstein">
+              <td><span class="person-name">לייזר גולדשטיין</span><span class="badge badge-lead">קצה חוט: שפולה</span></td>
+              <td>אחי סבתא בתיה</td>
+              <td>שירת בצבא הרוסי ונהרג במלה״ע ה-1. קצה חוט חזק ב-<code>gwar.mil.ru</code>: <em>Лейзер Гольдштейн</em>, יליד שפולה (פלך קייב), גדוד הרגלים ה-13, נעדר בקרב ב-11.11.1914 (דורש אימות שם אב).</td>
+              <td>GEDCOM · ארכיון הצבא הרוסי (РГВИА / <code>gwar.mil.ru</code>)</td>
+            </tr>
+            <tr data-branch="goldstein">
+              <td><span class="person-name">רחל ״אוקה״ פיקס + צבי גולדשטיין ורחל בהגון</span></td>
+              <td>אחי ואחות סבתא בתיה בחיפה</td>
+              <td>רחל אוקה (אשת פליק פיקס; בניה יאיר פיקס, דני יציב וזאבי) מתועדת ב<strong>פנקס בוגרים חיפה 1928</strong> כ״רחל פיקס״. גיסתה רחל בהגון (אשת צבי) מתועדת שם כ״בת משה״, רח׳ בית העם הדר הכרמל.</td>
+              <td>GEDCOM · פנקס בוגרים חיפה 1928 (עיל״ם) · ח״ק חיפה</td>
+            </tr>
+            <tr data-branch="goldstein">
+              <td><span class="person-name">חינה לפסקי ושייקה גולדשטיין</span></td>
+              <td>אחות ואח של סבתא בתיה</td>
+              <td>חינה נישאה לסמואל לפסקי והיגרה לארה״ב. שייקה נשאר כילד קטן (~1908–1917) אצל קרובים באוקראינה כשבתיה עלתה ב״החלוץ״; בדיקות ביד ושם וב-<code>pamyat-naroda.ru</code> לא מצאו רשומה ודאית תחת שמו.</td>
+              <td>GEDCOM · עדות משפחתית · סריקת יד ושם ו-<code>pamyat-naroda.ru</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 5: ROADMAP -->
+    <section id="roadmap">
+      <div class="section-header">
+        <h2>חלק ה׳: כיווני המשך אפשריים למחקר</h2>
+        <p>המפתחות הקונקרטיים לפתיחת הדור השישי בארכיוני ליטא ואוקראינה</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="folio-card">
+          <h3>ענפי ליטא (פיטלוק ופינקלשטיין)</h3>
+          <p>
+            • <strong>ספרי הלידה והנישואין של וירבאלן ווילקובישק (פלך סובאלקי):</strong>
+            מאגרי <strong>JRI-Poland / LitvakSIG</strong> שומרים על רישומי המאה ה-19 מוירבאלן החל מ-1808 — חיפוש על
+            <strong>שמואל וצירל פיטלוק</strong> ו<strong>יעקב אריה</strong> יכול לפתוח דור 6 אחורה!
+          </p>
+          <p>
+            • <strong>צאצאי לאה דרור (סלובודה) ושרה אביטל (קפלין) בישראל:</strong>
+            קרובי משפחה מדרגה ראשונה של אבא יהודה — ייתכן שבידיהם תמונות משפחתיות מוירבאלן ונווה שאנן.
+          </p>
+          <p>
+            • <strong>פרק א׳ ב״לא אישי בלבד״:</strong> עיון בשם העיירה המדויקת של יהודה ראובן ודבורה פינקלשטיין.
+          </p>
+        </div>
+
+        <div class="folio-card">
+          <h3>ענפי אוקראינה (מישקוב וגולדשטיין)</h3>
+          <p>
+            • <strong>ארכיון קירובוגרד / פלך חרסון (יליזבטגרד):</strong>
+            חיפוש ספרי הקהילה של יליזבטגרד מהמאה ה-19 אחר <strong>אברהם מישקוב</strong> (אביו של יוסף, יליד ~1864).
+          </p>
+          <p>
+            • <strong>אימות העיירה שפולה (פלך קייב) למשפחת גולדשטיין:</strong>
+            בדיקת ספרי הלידה של שפולה (ארכיון מחוז קייב / צ׳רקאסי) לאימות אם לייזר גולדשטיין משנת 1914 הוא אכן בן זאב (וולף).
+          </p>
+          <p>
+            • <strong>השלוחה האמריקאית (חינה וסמואל לפסקי):</strong>
+            חיפוש במפקדי ארה״ב 1920–1950 אחר <code>Samuel Lapsky / Lipsky</code> ואשתו <code>Chiena / Hena</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    הופק ונערך כחלק מפרויקט חקר השורשים המשפחתי של משפחת ברקאי · מקושר לאילן היוחסין המעודכן ב-GedcomQuery Pro (190 בני משפחה, 15 מקורות)
+  </footer>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      securityLevel: 'loose',
+      themeVariables: {
+        background: '#141922',
+        primaryColor: '#1B2230',
+        primaryTextColor: '#F2EDE4',
+        primaryBorderColor: '#9E7F45',
+        lineColor: '#9E7F45',
+        secondaryColor: '#141922',
+        tertiaryColor: '#10151E',
+        clusterBkg: '#111620',
+        clusterBorder: 'rgba(212, 175, 106, 0.35)',
+        fontFamily: 'Heebo, sans-serif',
+        fontSize: '13px'
+      },
+      flowchart: {
+        curve: 'basis',
+        padding: 14,
+        nodeSpacing: 26,
+        rankSpacing: 38
+      }
+    });
+
+    const buttons = document.querySelectorAll('.filter-btn');
+    const rows = document.querySelectorAll('#relativesBody tr');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        rows.forEach(row => {
+          row.style.display = (filter === 'all' || row.dataset.branch === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
