@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מחקר שורשים משפחתי | משפחת חביב–חג'ז–חסבאללה (מצרים, עין שמר, לונדון וצרפת)</title>
+  <meta name="description" content="מחקר גנאלוגי והיסטורי מעמיק על ארבעה דורות במשפחתה של אריאלה ברקאי לבית חביב: קהיר, אלכסנדריה, טורקיה, מחנה א-טור, קיבוץ עין שמר, לונדון, צרפת ואורגון — כולל מקורות ארכיוניים וצילומי מצבות." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg-abyss: #070C15;
+      --surface-deep: #0E1626;
+      --surface-inset: #132038;
+      --surface-hover: #192A47;
+      --accent-sky: #38BDF8;
+      --accent-cyan: #7DD3FC;
+      --accent-azure: #0EA5E9;
+      --accent-ring: rgba(56, 189, 248, 0.30);
+      --border-subtle: rgba(148, 197, 255, 0.11);
+      --text-ice: #F0F6FC;
+      --text-body: #CBD8E6;
+      --text-muted: #8BA3BF;
+      --badge-verified-bg: rgba(56, 189, 248, 0.16);
+      --badge-stone-bg: rgba(14, 165, 233, 0.24);
+      --badge-family-bg: rgba(99, 102, 241, 0.16);
+      --badge-family-text: #C7D2FE;
+      --badge-lead-bg: rgba(45, 212, 191, 0.14);
+      --badge-lead-text: #99F6E4;
+      --font-display: 'Frank Ruhl Libre', Georgia, serif;
+      --font-body: 'Heebo', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      background-color: var(--bg-abyss);
+      color: var(--text-ice);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 85% 50% at 50% -12%, rgba(56, 189, 248, 0.14), transparent 65%),
+        radial-gradient(ellipse 60% 45% at 88% 30%, rgba(14, 165, 233, 0.08), transparent 60%),
+        radial-gradient(ellipse 50% 40% at 10% 70%, rgba(59, 130, 246, 0.07), transparent 60%),
+        var(--bg-abyss);
+      color: var(--text-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-sky);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--accent-cyan);
+      border-bottom-color: var(--accent-cyan);
+      outline: none;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 12, 21, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-ice);
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      border: none;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-sky);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.8);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      border: none;
+      font-weight: 400;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-ice);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-sky {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 1rem;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid var(--accent-ring);
+      color: var(--accent-cyan);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-sky:hover {
+      background: rgba(56, 189, 248, 0.24);
+      border-color: var(--accent-sky);
+      color: #E0F2FE;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      border-radius: 8px;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-ice);
+      border-color: rgba(125, 211, 252, 0.35);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem 5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-subtitle-line {
+      color: var(--accent-sky);
+      font-size: 0.98rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      letter-spacing: 0.03em;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 5vw, 3.5rem);
+      font-weight: 900;
+      color: var(--text-ice);
+      line-height: 1.18;
+      margin: 0 auto 1.25rem;
+      max-width: 880px;
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 750px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.8;
+    }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .metric-item {
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      border-top: 2px solid var(--accent-sky);
+      border-radius: 10px;
+      padding: 1.2rem 1rem;
+    }
+
+    .metric-val {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      line-height: 1.1;
+      margin-bottom: 0.35rem;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2.4rem auto 0;
+      max-width: 900px;
+      background: var(--surface-inset);
+      border-right: 3px solid var(--accent-sky);
+      border-radius: 8px;
+      padding: 1.15rem 1.4rem;
+      text-align: right;
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    .callout strong {
+      color: var(--text-ice);
+    }
+
+    /* Sections */
+    section {
+      padding-top: 4rem;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--text-ice);
+      margin: 0 0 0.4rem;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Surname Cards */
+    .surname-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.3rem;
+    }
+
+    .folio-card {
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.65rem;
+    }
+
+    .folio-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin: 0 0 0.3rem;
+    }
+
+    .folio-meta {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .folio-card p {
+      margin: 0 0 0.85rem;
+      font-size: 0.95rem;
+    }
+
+    .folio-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Stories */
+    .stories-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.45rem;
+    }
+
+    .story-article {
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.85rem 2rem;
+    }
+
+    .story-article.featured {
+      border-color: var(--accent-ring);
+      background: linear-gradient(160deg, rgba(56, 189, 248, 0.08), var(--surface-deep) 48%);
+    }
+
+    .story-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.30);
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.7rem;
+    }
+
+    .story-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-ice);
+      margin: 0 0 0.85rem;
+      line-height: 1.35;
+    }
+
+    .story-article p {
+      margin: 0 0 0.9rem;
+      max-width: 82ch;
+      font-size: 0.98rem;
+    }
+
+    .story-article ul {
+      margin: 0.5rem 0 0.9rem;
+      padding-right: 1.3rem;
+      max-width: 82ch;
+    }
+
+    .story-article li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+
+    .stone-quote {
+      margin: 1.1rem 0;
+      background: var(--surface-inset);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-right: 3px solid var(--accent-sky);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: var(--text-ice);
+      line-height: 1.65;
+    }
+
+    .stone-quote small {
+      display: block;
+      margin-top: 0.45rem;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Tree Diagram */
+    .diagram-shell {
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.5rem;
+      overflow-x: auto;
+    }
+
+    .diagram-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .mermaid {
+      display: flex;
+      justify-content: center;
+      min-width: 820px;
+    }
+
+    /* Filter Tabs + Table */
+    .filter-bar {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.4rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-ice);
+      border-color: var(--accent-ring);
+    }
+
+    .filter-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent-sky);
+      color: var(--accent-cyan);
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      background: var(--surface-deep);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 800px;
+      font-size: 0.93rem;
+    }
+
+    thead th {
+      text-align: right;
+      padding: 1rem 1.1rem;
+      background: var(--surface-inset);
+      color: var(--accent-cyan);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    tbody td {
+      padding: 1rem 1.1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: rgba(56, 189, 248, 0.03);
+    }
+
+    .person-name {
+      font-weight: 700;
+      color: var(--text-ice);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-top: 0.25rem;
+      margin-left: 0.25rem;
+    }
+
+    .badge-verified {
+      background: var(--badge-verified-bg);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.40);
+    }
+
+    .badge-stone {
+      background: var(--badge-stone-bg);
+      color: #BAE6FD;
+      border: 1px solid rgba(14, 165, 233, 0.50);
+    }
+
+    .badge-family {
+      background: var(--badge-family-bg);
+      color: var(--badge-family-text);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+    }
+
+    .badge-lead {
+      background: var(--badge-lead-bg);
+      color: var(--badge-lead-text);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+    }
+
+    /* Roadmap & Audit */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-cyan);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.86em;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 2.2rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 920px) {
+      .surname-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 860px) {
+      .metrics-strip { grid-template-columns: repeat(2, 1fr); }
+      .roadmap-grid { grid-template-columns: 1fr; }
+      .story-article { padding: 1.35rem 1.25rem; }
+      .nav-links { display: none; }
+    }
+
+    @media print {
+      .topbar, .filter-bar { display: none !important; }
+      body, html { background: #fff !important; color: #111 !important; }
+      .folio-card, .story-article, .table-wrap, .metric-item, .callout, .stone-quote {
+        background: #fff !important;
+        color: #111 !important;
+        border-color: #ccc !important;
+      }
+      h1, h2, h3, .person-name, .story-title, .metric-val { color: #111 !important; }
+      a { color: #0369a1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ארכיון השורשים · משפחת חביב</span>
+      </a>
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#surnames">מקורות השמות</a>
+        <a href="#discoveries">סיפורים ותגליות</a>
+        <a href="#tree">אילן 4 דורות</a>
+        <a href="#relatives">בני משפחה ומקורות</a>
+        <a href="#audit">סריקת מאגרים</a>
+        <a href="#roadmap">המשך מחקר</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/" class="btn-sky">🌳 לאילן האינטראקטיבי</a>
+        <a href="/family-roots-research.html" class="btn-ghost">📜 דוח ברקאי–מישקוב</a>
+        <button type="button" class="btn-ghost" onclick="window.print()">🖨️ הדפסה / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-subtitle-line">דוח מחקר גנאלוגי והיסטורי · ענף אריאלה ברקאי לבית חביב</div>
+      <h1>משפחת חביב, חג'ז וחסבאללה:<br />מטורקיה וקהיר אל א-טור, עין שמר, לונדון וצרפת</h1>
+      <p class="hero-lead">
+        מחקר היסטורי וגנאלוגי המשלב ניתוח מעמיק של אילן היוחסין המשפחתי עם אימותים עצמאיים במרשמי האוכלוסין הרשמיים של אנגליה (FreeBMD ומרשם הצוואות), צרפת (INSEE), צילומי מצבות בבית העלמין חולון (GraveZ) וארכיוני יהדות מצרים וקיבוץ עין שמר.
+      </p>
+
+      <div class="metrics-strip">
+        <div class="metric-item">
+          <div class="metric-val">4</div>
+          <div class="metric-label">דורות מתועדים אחורה</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">6</div>
+          <div class="metric-label">ארצות (טורקיה, מצרים, ישראל, אנגליה, צרפת, ארה"ב)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">2</div>
+          <div class="metric-label">אסירי ציון במצרים (משה חביב ואידה חסבאללה)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">21</div>
+          <div class="metric-label">מקורות מתועדים ב-GEDCOM</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>עקרון מתודולוגי:</strong> לצד כל אדם בדוח מצוינים מיקומו המדויק באילן, המקור המאמת ודרך ההגעה אליו. הופרדו באופן חד וברור <strong>אימותים ארכיוניים ראשוניים</strong> (צילומי מצבות, רישומי נישואין ולידה ממשלתיים, תיעוד היסטורי) מ<strong>עדות משפחתית</strong> ומ<strong>מועמדים לבדיקה נוספת</strong>.
+      </div>
+    </header>
+
+    <!-- Surnames -->
+    <section id="surnames">
+      <div class="section-header">
+        <h2>מקורות שמות המשפחה</h2>
+        <p>השילוב של שלושת שמות המשפחה באילן — חביב, חג'ז (Hadjes) וחסבאללה — מצייר דיוקן מרתק של יהדות מצרים הקוסמופוליטית.</p>
+      </div>
+
+      <div class="surname-grid">
+        <article class="folio-card">
+          <h3>חביב · Habib / Ibn Habib</h3>
+          <div class="folio-meta">שורש שמי ח-ב-ב ("אהוב", "יקר") · ספרד העות'מאנית ומצרים</div>
+          <p>
+            ביהדות מצרים התמזגו שני זרמים הנושאים את השם: <strong>הזרם הספרדי ("אבן חביב" / "בן חביב")</strong> — צאצאי מגורשי ספרד ופורטוגל שנדדו לאימפריה העות'מאנית (סלוניקי, טורקיה, ירושלים ומצרים), ובהם גדולי חכמים כ<strong>רבי יעקב אבן חביב</strong> (מחבר "עין יעקב", 1450–1516), בנו <strong>רבי לוי בן חביב</strong> (המהרלב"ח) ו<strong>רבי משה בן חביב</strong> (הרמא"ח, הראשון לציון במאה ה-17).
+          </p>
+          <p>
+            לצידם התקיים <strong>הזרם המוסתערבי</strong> של יהודי מצרים הוותיקים. נישואי אברהם חביב לפלורה חג'ז (שמשפחתה ממוצא טורקי) והשמות האירופיים-ספרדיים במשפחה (פלורה, קלרה/קלרט, יוספינה) משקפים בבירור את הקהילה הספרדית-עות'מאנית בקהיר.
+          </p>
+        </article>
+
+        <article class="folio-card">
+          <h3>חג'ז · Hadjes / Hadjez / Hagiz</h3>
+          <div class="folio-meta">טורקיה העות'מאנית (איזמיר/איידין) ↔ קהיר ואלכסנדריה</div>
+          <p>
+            בסריקת מאגרי מצרים התברר שהכתיב הצרפתי-מצרי הרווח של השם הוא <strong>Hadjes / Hadjez</strong> (55 רשומות ב-<code>farhi.org</code>, בדיוק על הציר איזמיר/איידין ↔ קהיר ואלכסנדריה). שורשו מיוחס לחבל חג'אז, לכינוי הכבוד העות'מאני <em>חאג'י</em>, או לגרסה פונטית של משפחת הרבנים <strong>חגיז</strong> (שממנה יצאו רבי יעקב חגיז ורבי משה חגיז).
+          </p>
+          <p>
+            <strong>צירוף מקרים היסטורי מרתק:</strong> במאה ה-17 בירושלים העות'מאנית, <strong>רבי משה אבן חביב</strong> היה <strong>חתנו ותלמידו</strong> של <strong>רבי יעקב חגיז</strong> (שנפטר בקונסטנטינופול, טורקיה) — אותו מפגש שמות שחזר 250 שנה אחר כך בקהיר!
+          </p>
+        </article>
+
+        <article class="folio-card">
+          <h3>חסבאללה · Hasaballah</h3>
+          <div class="folio-meta">ערבית: حسب الله ("ה' מספיק לי") · אלכסנדריה, מצרים</div>
+          <p>
+            שם נעוריה של יוספינה (שושו) — שם תיאופורי ערבי-מצרי מובהק שפירושו <strong>"ה' מספיק לי"</strong> או <strong>"חשבונו של האל"</strong> (מאותה משפחת שמות כמו פרג'אללה, סעדאללה ופתחאללה; אין לו כל קשר לשם הלבנוני המודרני "חיזבאללה").
+          </p>
+          <p>
+            השם <strong>נדיר ביותר בקרב יהודי מצרים</strong> (0 תוצאות ב-<code>farhi.org</code> ובמאגרים ספרדיים מקוונים). השילוב שלו עם השם הפרטי <strong>פריד</strong> באלכסנדריה מצביע ככל הנראה על שורשים מוסתערביים מקומיים עמוקים או זיקה לקהילה הקראית/המקומית במצרים.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stories & Discoveries -->
+    <section id="discoveries">
+      <div class="section-header">
+        <h2>סיפורים ותגליות מאומתות</h2>
+        <p>שישה פרקים היסטוריים שצפו מתוך ההצלבה בין האילן המשפחתי לבין מרשמי ממשלה, מצבות וארכיונים.</p>
+      </div>
+
+      <div class="stories-stack">
+        <article class="story-article featured">
+          <span class="story-kicker">אימות היסטורי · ויקיפדיה העברית וארכיוני מצרים</span>
+          <h3 class="story-title">1. משה חביב ברשימת עשרת האסירים היהודים במחנה א-טור (1948–1949)</h3>
+          <p>
+            עם הכרזת המדינה במאי 1948 עצר המשטר המצרי מאות יהודים בחשד לציונות. בעוד רוב העצורים הוחזקו בקהיר (מחנה הקסטפ) ובאבוקיר, <strong>קבוצה מצומצמת של 10 פעילים ציוניים מרכזיים הופרדה והוגלתה למחנה המעצר המדברי המבודד א-טור שבסיני</strong>, לצד עצורים פוליטיים, קומוניסטים ואנשי האחים המוסלמים.
+          </p>
+          <div class="stone-quote">
+            "שמות האסירים הפעילים היהודים היו: יצחק אגיון, רפאל ארדיטי, יוסף בוסו, <strong>משה חביב</strong>, אדוארד כהן, יוסי לוי, מרסל סימון, שמעון ענתבי, שמואל שפיטלניק ואדי שמע."
+            <small>מקור: <a href="https://he.wikipedia.org/wiki/%D7%90-%D7%98%D7%95%D7%A8" target="_blank" rel="noopener">ויקיפדיה העברית — הערך "א-טור"</a> (מאומת גם בארכיון VS ובמחקרי המרכז למורשת המודיעין)</small>
+          </div>
+          <p>
+            האסירים בא-טור סבלו מתנאי בידוד קשים אך הקימו חיי חברה, ספורט ודיונים ואף פתחו ב<strong>שביתות רעב</strong> כדי לאפשר הכנסת חבילות מהקהילה בקהיר. <strong>אחרוני האסירים הוחזרו למחנה הקסטפ ביוני 1949</strong> — בדיוק חודש לפני הגעת "הגרעין המצרי" ל<strong>קיבוץ עין שמר</strong> ביולי 1949, וחודשיים לפני עליית דודתו רחל מדג'ר (חג'ז) ובעלה אברהם מדג'ר (11.8.1949)!
+          </p>
+        </article>
+
+        <article class="story-article featured">
+          <span class="story-kicker">תגלית מצבה · GraveZ בית העלמין הדרום, חולון</span>
+          <h3 class="story-title">2. איתור מצבת קלרה ("קלרט") ביג'ו בחולון (1919–1997)</h3>
+          <p>
+            בעקבות המידע כי אחותו של משה נישאה לשם משפחה דומה ל"ביז'ו" ונפטרה בישראל, סרקנו את מאגר בתי העלמין הארצי <strong>GraveZ</strong> תחת כתיבי השם <code>ביג'ו / ביז'ו / ביג'יו</code> ואיתרנו את מצבתה המדויקת בבית העלמין הדרום (חולון–בת ים), גוש 17, אזור 7, שורה 34, מקום 17:
+          </p>
+          <div class="stone-quote">
+            "יקירתנו ביג'ו קלרה בת פלורה ואברהם · נפ' ט' סיון תשנ"ז · 1919 - 1997 · ת נ צ ב"ה"
+            <small>מקור: <a href="https://gravez.me/deceased/F5058167-64F1-4AE0-81C3-C72C3B3896B6" target="_blank" rel="noopener">צילום המצבה הרשמי באתר GraveZ</a> (תאריך פטירה לועזי: 14 ביוני 1997)</small>
+          </div>
+          <p>
+            <strong>נקודה מרתקת לבירור משפחתי:</strong> לפי המסורת המשפחתית קלרט נולדה מנישואיו הראשונים של אברהם חביב, אך על המצבה עצמה נחקק במפורש <strong>"בת פלורה ואברהם"</strong> — ייתכן שגם קלרה הייתה בתה הביולוגית של פלורה (נולדה ב-1919, שמונה שנים לפני משה יליד 1927), או שפלורה גידלה אותה כאם לכל דבר ולכן כך בחרו בני משפחתה להנציחה.
+          </p>
+        </article>
+
+        <article class="story-article featured">
+          <span class="story-kicker">אימות ממשלתי · FreeBMD ומרשם הצוואות הבריטי</span>
+          <h3 class="story-title">3. הענף הלונדוני (דניאל חביב ופלורי–פרי ניוטון) — אומת במרשמי אנגליה</h3>
+          <p>
+            סריקה ישירה במרשם האוכלוסין הרשמי של אנגליה וויילס (<strong>FreeBMD</strong>) ובמרשם הצוואות הממשלתי הבריטי (<strong>gov.uk</strong>) אימתה באופן מלא ועצמאי את הענף הלונדוני וחשפה תאריכים ושמות אמצעיים מלאים:
+          </p>
+          <ul>
+            <li><strong>נישואי פלורה ("פלורי") חביב ופרי ניוטון:</strong> רבעון ינואר–מרץ <strong>1976</strong>, מחוז רישום <strong>Brent</strong> (צפון-מערב לונדון), כרך <code>11</code>, עמוד <code>600</code>. ברישום הרשמי מופיע שמה כ-<strong>Flora Habib</strong> (קרויה על שם סבתה פלורה חביב לבית חג'ז!).</li>
+            <li><strong>לידת שני הילדים (במחוז Hendon, לונדון — אם לבית Habib):</strong> <strong>Jessica Ruth Newton</strong> (נולדה <strong>1984</strong>, כרך <code>13</code>, עמ' <code>408</code>) ו-<strong>Richard Andrew Newton</strong> (נולד <strong>1988</strong>, כרך <code>13</code>, עמ' <code>618</code>) — אשר התגוררו באזור <strong>Borehamwood</strong>.</li>
+            <li><strong>פרי ניוטון בקהילה היהודית בלונדון:</strong> רישומי Companies House ו-Charity Commission בבריטניה מקשרים את <strong>Perry Newton</strong> ל-Borehamwood ולתפקידו כמנהל הקהילה (Community Director) של <strong>בית הכנסת הרפורמי אדג'וור והנדון (EHRS)</strong>.</li>
+            <li><strong>מועמד חזק מאוד לדניאל חביב במרשם הצוואות הבריטי:</strong> <strong>Daniel Albert Habib</strong>, נפטר ב-<strong>31 בדצמבר 2022</strong>, צוואה אושרה ב-<strong>23 ביוני 2023</strong> (<code>Principal Registry</code>, לונדון, תיק מס' <code>1680003007383622</code>).</li>
+          </ul>
+        </article>
+
+        <article class="story-article">
+          <span class="story-kicker">היסטוריה חברתית · ארכיון קיבוץ עין שמר ומט"ח</span>
+          <h3 class="story-title">4. "הגרעין המצרי" בקיבוץ עין שמר והסערה הפוליטית של 1953</h3>
+          <p>
+            ביולי 1949 הגיעה לקיבוץ עין שמר קבוצה של כ-80–90 צעירים וצעירות משכילים מבוגרי "השומר הצעיר" ("העברי הצעיר") בקהיר ובאלכסנדריה, שפעלו במחתרת מאז 1947. המעבר מהחיים הקוסמופוליטיים של קהיר ואלכסנדריה אל משטר הצנע בקיבוץ יצר מפגש תרבותי מרתק.
+          </p>
+          <p>
+            בשנת <strong>1953</strong> (השנה שבה נולדה אריאלה!) פקד את עין שמר משבר אידיאולוגי חריף סביב פילוג "סיעת השמאל" של משה סנה, שבעקבותיו עזבו או הוצאו רבים מחברי הגרעין המצרי מהקיבוץ ועברו לחיי העיר (כולל אזור תל אביב–חולון). זהו הרקע הישיר לתקופתם של משה ושושו בעין שמר ולמעברם בהמשך.
+          </p>
+        </article>
+
+        <article class="story-article">
+          <span class="story-kicker">גבורה והצלה · יהדות מצרים 1967–1972</span>
+          <h3 class="story-title">5. אידה חסבאללה — אסירת ציון במצרים וחילוץ הצלב האדום (1972)</h3>
+          <p>
+            אמה של שושו, <strong>אידה חסבאללה</strong> (ששמה מאומת לצד פריד על מצבת בתה יוספינה בחולון), הייתה גם היא <strong>אסירת ציון במצרים</strong>: היא אירחה שליחים מישראל בביתה, ולאחר שאחד מהם השאיר בביתה חומרים ציוניים — נתפסה על ידי השלטונות המצריים.
+          </p>
+          <p>
+            עלייתה ארצה סביב שנת <strong>1972</strong> בסיוע <strong>הצלב האדום הבינלאומי</strong> משתלבת בפרק החותם של יהדות מצרים: לאחר מעצר הגברים היהודים ב-1967, ניהל הצלב האדום מגעים הומניטריים שהובילו ב-1970–1972 להתרת יציאתם של אחרוני היהודים שנותרו מאחור — רובם מבוגרים שיצאו חסרי כל.
+          </p>
+        </article>
+
+        <article class="story-article">
+          <span class="story-kicker">הליופוליס ובוסטון · Diarna, The Boston Globe ו-BillionGraves</span>
+          <h3 class="story-title">6. בית הכנסת ויטאלי מדג'ר בהליופוליס (1928) והקשר לנשיא ארה"ב גרובר קליבלנד</h3>
+          <p>
+            דודה רבא של אריאלה, רחל חג'ז (אחות סבתה פלורה, ילידת טורקיה 1899), נישאה ל<strong>אברהם מדג'ר</strong> (יליד <strong>הליופוליס</strong>, 1897). משפחת מדג'ר הייתה ממייסדות הקהילה בפרבר היוקרתי הליופוליס שבקהיר, ועל שמה הוקם ב-1928 <strong>בית הכנסת ויטאלי מדג'ר</strong> (ששוקם לאחרונה ובספטמבר 2023 נערכה בו תפילת ראש השנה ראשונה מזה 70 שנה).
+          </p>
+          <p>
+            <strong>אימות סיפור הנשיא האמריקאי:</strong> בתם של רחל ואברהם, <strong>אביבה מדג'ר</strong> (1925–2010), נישאה לבמאי והצייר <strong>מרדכי כהן</strong> (1921–2008). אחיו <strong>אלפרד (פרד) כהן</strong> (1913–1998) נישא ב-1968 ל<strong>מריון קליבלנד</strong> (1926–2014). בדיקה מול מודעת האבל ב-<em>The Boston Globe</em> (<code>Legacy.com</code>) ו-<code>WikiTree</code> אימתה לחלוטין: מריון הייתה <strong>נכדתו הישירה של נשיא ארה"ב ה-22 וה-24, גרובר קליבלנד</strong>!
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mermaid Tree -->
+    <section id="tree">
+      <div class="section-header">
+        <h2>תרשים האילן המורחב (4 דורות)</h2>
+        <p>מיפוי כל ענפי המשפחה: טורקיה וקהיר, ענף לונדון–Borehamwood, ענף צרפת–חולון, ענף אלכסנדריה וענף הליופוליס.</p>
+      </div>
+      <div class="diagram-shell">
+        <div class="diagram-note">ניתן לגלול לרוחב במסכים קטנים · כל המזהים (<code>I500...</code>) תואמים לקובץ ה-GEDCOM המעודכן.</div>
+        <div class="mermaid">
+flowchart TD
+    subgraph G3["דור 3+ · סבים רבא (טורקיה ומצרים, המאה ה-19)"]
+      G3_H1["סבא רבא חג'ז (I500081)"]
+      G3_H2["שרה חג'ז · ילידת טורקיה (I500082)"]
+      G3_M1["יוסף מדג'ר · מצרים (I500087)"]
+    end
+
+    subgraph G2["דור 2+ · סבים ודודים רבא (קהיר, הליופוליס ואלכסנדריה)"]
+      G2_W1["אישה ראשונה לא ידועה (I500215)"]
+      G2_AH["אברהם חביב · נפטר במצרים (I500102)"]
+      G2_F["פלורה חביב לבית חג'ז · נפטרה במצרים (I500080)"]
+      G2_R["רחל מדג'ר לבית חג'ז · 1899 טורקיה - 1978 (I500083)"]
+      G2_AM["אברהם מדג'ר · 1897 הליופוליס - 1978 (I500084)"]
+      G2_FR["פריד חסבאללה · אלכסנדריה (I500101)"]
+      G2_ID["אידה חסבאללה · אסירת ציון, עלתה 1972 (I500100)"]
+    end
+
+    subgraph G1["דור 1+ · הורים, דודים ובני דודים (ישראל, לונדון וצרפת)"]
+      G1_CL["קלרה 'קלרט' ביג'ו · 1919 - 14.6.1997 חולון (I500213)"]
+      G1_S2["אחות לא ידועה לבית חביב (I500216)"]
+      G1_M["משה חביב · אסיר ציון בא-טור · 1927 קהיר - 15.10.2006 חולון (I500009)"]
+      G1_S["יוספינה 'שושו' חסבאללה · 24.3.1930 אלכסנדריה - 13.5.2014 חולון (I500010)"]
+      G1_DN["דניאל חביב · לונדון (I500214)"]
+      G1_ES["אסתר חביב · לונדון (I500217)"]
+      G1_AV["אביבה כהן לבית מדג'ר · 1925 - 2010 (I500085)"]
+      G1_MC["מרדכי כהן · במאי וצייר · 1921 - 2008 (I500089)"]
+    end
+
+    subgraph G0["דור 0 ו-1- · אריאלה, אבי וענף לונדון–ניוטון"]
+      G0_A["אריאלה ברקאי לבית חביב · 11.9.1953 ישראל (I500008)"]
+      G0_AV["אבי חביב · פורטלנד, אורגון (I500222)"]
+      G0_ML["מליסה חביב ז''ל (I500223)"]
+      GM1_DL["דילן חביב · פורטלנד (I500224)"]
+      G0_FL["פלורה 'פלורי' חביב/ניוטון ז''ל · נישאה 1976 Brent (I500218)"]
+      G0_PN["פרי ניוטון · Borehamwood (I500219)"]
+      GM1_JN["ג'סיקה רות ניוטון · 1984 Hendon (I500220)"]
+      GM1_RN["ריצ'רד אנדרו ניוטון · 1988 Hendon (I500221)"]
+    end
+
+    G3_H1 --- G3_H2
+    G3_H1 --> G2_F
+    G3_H1 --> G2_R
+    G3_M1 --> G2_AM
+
+    G2_AH --- G2_W1
+    G2_AH --- G2_F
+    G2_AM --- G2_R
+    G2_FR --- G2_ID
+
+    G2_W1 --> G1_CL
+    G2_W1 --> G1_S2
+    G2_F --> G1_M
+    G2_F --> G1_DN
+    G2_FR --> G1_S
+    G2_AM --> G1_AV
+
+    G1_M --- G1_S
+    G1_DN --- G1_ES
+    G1_AV --- G1_MC
+
+    G1_M --> G0_A
+    G1_M --> G0_AV
+    G0_AV --- G0_ML
+    G0_AV --> GM1_DL
+
+    G1_DN --> G0_FL
+    G0_FL --- G0_PN
+    G0_FL --> GM1_JN
+    G0_FL --> GM1_RN
+        </div>
+      </div>
+    </section>
+
+    <!-- Relatives Table -->
+    <section id="relatives">
+      <div class="section-header">
+        <h2>מיפוי בני המשפחה, תפקידם באילן ומקורותיהם</h2>
+        <p>סנן לפי ענף משפחתי כדי לבחון את הפרטים המדויקים, הקישורים הארכיוניים ודרך ההגעה לכל אדם.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="סינון לפי ענף">
+        <button type="button" class="filter-btn active" data-filter="all">הכל (22)</button>
+        <button type="button" class="filter-btn" data-filter="habib">ענף חביב · קהיר–עין שמר–אורגון</button>
+        <button type="button" class="filter-btn" data-filter="london-france">ענף לונדון וצרפת · דניאל וקלרט</button>
+        <button type="button" class="filter-btn" data-filter="hasaballah">ענף חסבאללה · אלכסנדריה</button>
+        <button type="button" class="filter-btn" data-filter="hajaz-madjar">ענף חג'ז–מדג'ר–כהן · טורקיה–הליופוליס</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>שם ודור באילן</th>
+              <th>תאריכים ומקומות</th>
+              <th>מי זה באילן ופרטים מרכזיים</th>
+              <th>מקורות ודרך ההגעה</th>
+            </tr>
+          </thead>
+          <tbody id="relativesBody">
+            <!-- Habib Core -->
+            <tr data-branch="habib">
+              <td>
+                <span class="person-name">אריאלה ברקאי לבית חביב</span>
+                דור 0 · <code>@I500008@</code>
+                <div><span class="badge badge-family">מוקד העץ</span></div>
+              </td>
+              <td>נולדה 11.9.1953, ישראל</td>
+              <td>בת משה ויוספינה (שושו) חביב; אשת דן ברקאי (נישאו 10.7.1984).</td>
+              <td>קובץ העץ <code>Barkai Danny Familytree.ged</code> (<code>@S500001@</code> — צור Web Site / MyHeritage).</td>
+            </tr>
+            <tr data-branch="habib">
+              <td>
+                <span class="person-name">אבי חביב, מליסה ז"ל ודילן</span>
+                דור 0 ו-1- · <code>@I500222@–224@</code>
+                <div><span class="badge badge-family">עדות משפחתית</span></div>
+              </td>
+              <td>פורטלנד, אורגון, ארה"ב</td>
+              <td>אחיה של אריאלה (בן משה ויוספינה חביב), אשתו מליסה ז"ל ובנם דילן חביב.</td>
+              <td>עדות משפחתית (<code>@S500017@</code>). טרם אותרה מודעת אבל מקוונת למליסה בפורטלנד.</td>
+            </tr>
+            <tr data-branch="habib">
+              <td>
+                <span class="person-name">משה חביב ז"ל</span>
+                דור 1+ · <code>@I500009@</code>
+                <div><span class="badge badge-verified">אסיר ציון · א-טור</span><span class="badge badge-stone">צילום מצבה</span></div>
+              </td>
+              <td>נולד 1927, קהיר, מצרים<br />נפטר 15.10.2006 (כ"ד בתשרי תשס"ז)<br />חולון, גוש 26, אזור 3, שורה 1א, מקום 1א</td>
+              <td>אביה של אריאלה (בן אברהם ופלורה חביב). פעיל ציוני שנכלא בא-טור (1948–1949), עלה לקיבוץ עין שמר ונישא ליוספינה (~1952).</td>
+              <td><a href="https://gravez.me/deceased/DE960803-65E4-4E22-AF57-06ECFEB98A6F" target="_blank" rel="noopener">GraveZ</a> + <code>evel.co.il</code> + <a href="https://he.wikipedia.org/wiki/%D7%90-%D7%98%D7%95%D7%A8" target="_blank" rel="noopener">ויקיפדיה ("א-טור")</a> + קובץ העץ.</td>
+            </tr>
+            <tr data-branch="habib">
+              <td>
+                <span class="person-name">אברהם חביב ז"ל</span>
+                דור 2+ · <code>@I500102@</code>
+                <div><span class="badge badge-stone">מאומת על מצבות ילדיו</span></div>
+              </td>
+              <td>נפטר במצרים</td>
+              <td>סבה של אריאלה מצד אביה. נשוי פעמיים: מאשתו הראשונה נולדו שתי בנות (קלרט ואחותה), ומפלורה לבית חג'ז נולדו משה ודניאל.</td>
+              <td>קובץ העץ (<code>@F500037@</code>) + צילומי המצבות של משה חביב ושל קלרה ביג'ו בחולון (<code>@S500021@</code>) + עדות משפחתית.</td>
+            </tr>
+            <tr data-branch="habib">
+              <td>
+                <span class="person-name">פלורה חביב לבית חג'ז ז"ל</span>
+                דור 2+ · <code>@I500080@</code>
+                <div><span class="badge badge-stone">מאומת על מצבת קלרה</span></div>
+              </td>
+              <td>נפטרה במצרים</td>
+              <td>סבתה של אריאלה מצד אביה (אשת אברהם חביב, אחות רחל מדג'ר לבית חג'ז). אמו של משה ודניאל, ומצוינת גם על מצבת קלרה ביג'ו ("בת פלורה ואברהם").</td>
+              <td>קובץ העץ (<code>@S500003@</code> — ניצה ברקוביץ) + <a href="https://gravez.me/deceased/F5058167-64F1-4AE0-81C3-C72C3B3896B6" target="_blank" rel="noopener">מצבת קלרה ביג'ו ב-GraveZ</a> + עדות משפחתית.</td>
+            </tr>
+
+            <!-- London & France -->
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">קלרה ("קלרט") ביג'ו לבית חביב ז"ל</span>
+                דור 1+ · <code>@I500213@</code>
+                <div><span class="badge badge-stone">תגלית מצבה · GraveZ</span></div>
+              </td>
+              <td>נולדה 1919<br />נפטרה 14.6.1997 (ט' בסיוון תשנ"ז)<br />חולון, גוש 17, אזור 7, שורה 34, מקום 17</td>
+              <td>דודתה של אריאלה (אחות משה חביב). התגוררה בצרפת ונפטרה בישראל. על המצבה חקוק במפורש: "ביג'ו קלרה בת פלורה ואברהם".</td>
+              <td><a href="https://gravez.me/deceased/F5058167-64F1-4AE0-81C3-C72C3B3896B6" target="_blank" rel="noopener">צילום מצבה ב-GraveZ</a> (<code>@S500021@</code>) + עדות משפחתית (<code>@S500017@</code>).</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">אחות לא ידועה לבית חביב</span>
+                דור 1+ · <code>@I500216@</code>
+                <div><span class="badge badge-family">עדות משפחתית</span><span class="badge badge-lead">מועמדת ב-INSEE</span></div>
+              </td>
+              <td>מצרים / צרפת (?)</td>
+              <td>אחותה של קלרט (בת אברהם חביב מאשתו הראשונה <code>@I500215@</code>). שמה הפרטי אינו זכור.</td>
+              <td>עדות משפחתית (<code>@S500017@</code>). מועמדת לבדיקה בצרפת: <a href="https://deces.matchid.io/id/YOoog7pt2RB_" target="_blank" rel="noopener">Lucienne HABIB</a> (ילידת קהיר 17.5.1914 – נפטרה 10.2.2008 ליד פריז).</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">דניאל חביב ואסתר חביב</span>
+                דור 1+ · <code>@I500214@</code>, <code>@I500217@</code>
+                <div><span class="badge badge-lead">מועמד חזק · Probate UK</span></div>
+              </td>
+              <td>לונדון, אנגליה</td>
+              <td>אחיו המלא של משה חביב (בן אברהם ופלורה חביב) ורעייתו אסתר; הוריה של פלורה ("פלורי") חביב.</td>
+              <td>עדות משפחתית (<code>@S500017@</code>) + מועמד במרשם הצוואות הממשלתי הבריטי (<code>@S500020@</code>): <code>Daniel Albert Habib</code>, נפטר 31.12.2022, תיק <code>1680003007383622</code>, לונדון.</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">פלורה ("פלורי") חביב / ניוטון ז"ל</span>
+                דור 0 · <code>@I500218@</code>
+                <div><span class="badge badge-verified">מאומת · FreeBMD UK</span></div>
+              </td>
+              <td>נישאה מרץ 1976, Brent, לונדון<br />נפטרה (אנגליה)</td>
+              <td>בת דודתה הראשונה של אריאלה (בת דניאל ואסתר חביב). רשומה בנישואיה כ-<code>Flora Habib</code>; נישאה לפרי ניוטון והתגרשה ממנו.</td>
+              <td><strong>FreeBMD (GRO England &amp; Wales)</strong>: <code>Marriages Mar 1976, Brent, Vol. 11, Page 600</code> (<code>@S500019@</code>) + עדות משפחתית.</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">פרי ניוטון (Perry Newton)</span>
+                דור 0 · <code>@I500219@</code>
+                <div><span class="badge badge-verified">מאומת · FreeBMD &amp; UK</span></div>
+              </td>
+              <td>נישא מרץ 1976, Brent · אזור Borehamwood</td>
+              <td>בעלה לשעבר של פלורי חביב; אביהם של ג'סיקה וריצ'רד. פעיל באזור Borehamwood ומנהל קהילת בית הכנסת הרפורמי EHRS.</td>
+              <td><strong>FreeBMD</strong> (<code>Mar 1976, Brent, Vol. 11, Page 600</code>) + UK Companies House &amp; Charity Commission (<code>ehrs.uk</code>).</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">ג'סיקה רות ניוטון</span>
+                דור 1- · <code>@I500220@</code>
+                <div><span class="badge badge-verified">מאומת · FreeBMD UK</span></div>
+              </td>
+              <td>נולדה 1984, Hendon, לונדון · Borehamwood</td>
+              <td>בתם של פלורי חביב ופרי ניוטון.</td>
+              <td><strong>FreeBMD (GRO)</strong>: <code>Births 1984, Jessica Ruth Newton (Mother: Habib), Hendon, Vol. 13, Page 408</code> (<code>@S500019@</code>).</td>
+            </tr>
+            <tr data-branch="london-france">
+              <td>
+                <span class="person-name">ריצ'רד אנדרו ניוטון</span>
+                דור 1- · <code>@I500221@</code>
+                <div><span class="badge badge-verified">מאומת · FreeBMD UK</span></div>
+              </td>
+              <td>נולד 1988, Hendon, לונדון · Borehamwood</td>
+              <td>בנם של פלורי חביב ופרי ניוטון (אחיה של ג'סיקה). שמו המלא אותר באופן עצמאי במרשם הלידות הבריטי.</td>
+              <td><strong>FreeBMD (GRO)</strong>: <code>Births 1988, Richard Andrew Newton (Mother: Habib), Hendon, Vol. 13, Page 618</code> (<code>@S500019@</code>).</td>
+            </tr>
+
+            <!-- Hasaballah -->
+            <tr data-branch="hasaballah">
+              <td>
+                <span class="person-name">יוספינה ("שושו") חביב לבית חסבאללה ז"ל</span>
+                דור 1+ · <code>@I500010@</code>
+                <div><span class="badge badge-stone">צילום מצבה · GraveZ</span></div>
+              </td>
+              <td>נולדה 24.3.1930, אלכסנדריה (?)<br />נפטרה 13.5.2014 (י"ג באייר תשע"ד)<br />חולון, גוש 26, אזור 3, שורה 1א, מקום 1א</td>
+              <td>אמה של אריאלה (בת פריד ואידה חסבאללה). עלתה לקיבוץ עין שמר ונישאה למשה חביב. תוקן תאריך הפטירה מ-2015 ל-13.5.2014.</td>
+              <td><a href="https://gravez.me/deceased/CAC36168-8369-415B-AB3B-C7A836478A5F" target="_blank" rel="noopener">צילום מצבה ב-GraveZ</a> + <code>evel.co.il</code> + קובץ העץ + עדות משפחתית.</td>
+            </tr>
+            <tr data-branch="hasaballah">
+              <td>
+                <span class="person-name">פריד חסבאללה ז"ל</span>
+                דור 2+ · <code>@I500101@</code>
+                <div><span class="badge badge-stone">מאומת על מצבת יוספינה</span></div>
+              </td>
+              <td>אלכסנדריה, מצרים (?)</td>
+              <td>סבה של אריאלה מצד אמה (בעלה של אידה ואביה של יוספינה/שושו חביב).</td>
+              <td>קובץ העץ (<code>@F500047@</code>) + כיתוב המצבה של בתו יוספינה ("בת אידה ופריד", <code>@S500021@</code>) + עדות משפחתית.</td>
+            </tr>
+            <tr data-branch="hasaballah">
+              <td>
+                <span class="person-name">אידה חסבאללה ז"ל</span>
+                דור 2+ · <code>@I500100@</code>
+                <div><span class="badge badge-family">אסירת ציון · הצלב האדום</span><span class="badge badge-stone">מאומת על מצבת יוספינה</span></div>
+              </td>
+              <td>עלתה ארצה ~1972<br />קבורה בבית העלמין חולון</td>
+              <td>סבתה של אריאלה מצד אמה. אסירת ציון במצרים (אירחה שליחים מישראל ונתפסה בשל חומרים ציוניים), חולצה בסיוע הצלב האדום (~1972).</td>
+              <td>קובץ העץ + כיתוב המצבה של בתה יוספינה (<code>@S500021@</code>) + עדות משפחתית (<code>@S500017@</code>). <em>לא אותרה עדיין ב-GraveZ תחת "חסבאללה" — דרוש כתיב חלופי או שנת פטירה.</em></td>
+            </tr>
+
+            <!-- Hajaz - Madjar - Cohen -->
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">סבא רבא חג'ז ושרה חג'ז ז"ל</span>
+                דור 3+ · <code>@I500081@</code>, <code>@I500082@</code>
+                <div><span class="badge badge-verified">הדור הקדום ביותר</span></div>
+              </td>
+              <td>שרה נולדה בטורקיה (~1870–1880)</td>
+              <td>סבא וסבתא רבא של אריאלה מצד אביה; הוריהן של פלורה חביב ורחל מדג'ר.</td>
+              <td>קובץ העץ (<code>@S500003@</code> — ניצה ברקוביץ, ניצה Web Site / MyHeritage).</td>
+            </tr>
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">רחל מדג'ר לבית חג'ז ז"ל</span>
+                דור 2+ · <code>@I500083@</code>
+              </td>
+              <td>נולדה 1899, טורקיה · עלתה 11.8.1949<br />נפטרה ינואר 1978 (שבט תשל"ח)</td>
+              <td>דודה רבא של אריאלה (אחות סבתה פלורה חביב); אשת אברהם מדג'ר.</td>
+              <td>קובץ העץ (<code>@S500003@</code> — ניצה ברקוביץ).</td>
+            </tr>
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">אברהם מדג'ר (בן יוסף מדג'ר) ז"ל</span>
+                דור 2+ · <code>@I500084@</code>, אביו <code>@I500087@</code>
+                <div><span class="badge badge-lead">קצה חוט · farhi.org</span></div>
+              </td>
+              <td>נולד 1897, הליופוליס, מצרים · עלה 11.8.1949<br />נפטר דצמבר 1978 (כסלו תשל"ט), חולון</td>
+              <td>בעלה של רחל חג'ז; בן יוסף מדג'ר (<code>@I500087@</code>). קשור לקהילת הליופוליס (בית הכנסת ויטאלי מדג'ר, 1928).</td>
+              <td>קובץ העץ (<code>@S500003@</code>). מועמד לבדיקה ב-<code>farhi.org</code>: <a href="https://www.farhi.org/genealogy/getperson.php?personID=I188313&tree=Farhi" target="_blank" rel="noopener">Madjar Bekhor Joseph</a> מקהיר (אביו של Marco, יליד קהיר 1916).</td>
+            </tr>
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">שרה מדג'ר ז"ל</span>
+                דור 1+ · <code>@I500086@</code>
+              </td>
+              <td>14.3.1923 – 20.2.2006 (ירקון)</td>
+              <td>בת דודה ראשונה של משה חביב (בת רחל ואברהם מדג'ר).</td>
+              <td>קובץ העץ (<code>@S500003@</code>).</td>
+            </tr>
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">אביבה כהן לבית מדג'ר ומרדכי כהן ז"ל</span>
+                דור 1+ · <code>@I500085@</code>, <code>@I500089@</code>
+                <div><span class="badge badge-stone">BillionGraves · ירקון</span></div>
+              </td>
+              <td>אביבה: 10.4.1925 מצרים – 4.7.2010<br />מרדכי: 7.1.1921 מצרים – 5.6.2008<br />עלו לא"י 1945 · בית העלמין ירקון</td>
+              <td>בת דודה ראשונה של משה חביב ובעלה הבמאי והצייר מרדכי כהן (בן אהרון כהן יליד טורקיה 1890 ולינדה ילידת איטליה 1890).</td>
+              <td>קובץ העץ (<code>@S500003@</code>) + <code>BillionGraves</code> (<code>10147:75008613</code>, <code>10147:75008614</code>).</td>
+            </tr>
+            <tr data-branch="hajaz-madjar">
+              <td>
+                <span class="person-name">אלפרד (פרד) כהן ומריון קליבלנד-כהן ז"ל</span>
+                דור 1+ · <code>@I500093@</code>, <code>@I500094@</code>
+                <div><span class="badge badge-verified">מאומת · Boston Globe</span></div>
+              </td>
+              <td>אלפרד: 1913 מצרים – 1998 ארה"ב<br />מריון: 1926 ארה"ב – 21.2.2014 בוסטון</td>
+              <td>אחיו של מרדכי כהן ורעייתו (נישאו 1968, חיו ברומא ובבולטימור) — נכדתו הישירה של נשיא ארה"ב גרובר קליבלנד.</td>
+              <td>קובץ העץ (<code>@S500003@</code>) + מודעת אבל ב-<em>The Boston Globe</em> (<code>Legacy.com</code>) ו-<code>WikiTree</code>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Live Database Audit -->
+    <section id="audit">
+      <div class="section-header">
+        <h2>יומן סריקת המאגרים המקוונים</h2>
+        <p>תיעוד שקוף של כל מאגר שנסרק בפועל — מה נמצא, מה נשלל ומה דורש התחברות אישית.</p>
+      </div>
+      <div class="roadmap-grid">
+        <div class="folio-card">
+          <h3>מאגרים שנסרקו במלואם (ללא התחברות)</h3>
+          <p>• <strong>GraveZ (<code>gravez.me</code>):</strong> אותרו ואומתו צילומי המצבות של <strong>קלרה ביג'ו</strong> (1919–1997), <strong>משה חביב</strong> (2006) ו<strong>יוספינה חביב</strong> (1930–2014). 0 תוצאות ל"אידה חסבאללה" תחת כתיבי חסב/חסבאללה.</p>
+          <p>• <strong>FreeBMD אנגליה (<code>freebmd.org.uk</code>):</strong> אומתו נישואי <code>Flora Habib &amp; Perry Newton</code> (1976) ולידות <code>Jessica Ruth</code> (1984) ו-<code>Richard Andrew</code> (1988).</p>
+          <p>• <strong>מרשם הצוואות הבריטי (<code>probatesearch.service.gov.uk</code>):</strong> אותר <code>Daniel Albert Habib</code> (נפטר 31.12.2022, Principal Registry לונדון).</p>
+          <p>• <strong>INSEE צרפת (<code>deces.matchid.io</code>):</strong> 0 תוצאות ל-<code>Clairette Habib</code>; אותרה מועמדת אחת ילידת קהיר: <code>Lucienne Habib</code> (1914–2008).</p>
+          <p>• <strong>Les Fleurs de l'Orient (<code>farhi.org</code>):</strong> נסרקו 76 רשומות <code>Habib</code>, 55 רשומות <code>Hadjes/Hadjez</code> (איזמיר↔קהיר/אלכסנדריה) ו-18 רשומות <code>Madjar</code> (כולל <code>Madjar Bekhor Joseph</code> מקהיר). 0 תוצאות ל-<code>Hasaballah</code>.</p>
+        </div>
+
+        <div class="folio-card">
+          <h3>מאגרים הדורשים התחברות או פנייה ישירה</h3>
+          <p>• <strong>IGRA (<code>genealogy.org.il/AID/</code>):</strong> מכיל 4.24 מיליון רשומות (עודכן דצמבר 2026), אך החיפוש הפנימי מחייב התחברות לחשבון חינמי.</p>
+          <p>• <strong>עיתונות יהודית היסטורית (<code>nli.org.il</code>):</strong> מוגן במסך אימות אנושי (Cloudflare) — ניתן לחפש בו ישירות מהדפדפן עבור <code>"משה חביב" "עין שמר"</code> ו<code>"אברהם מדג'ר"</code>.</p>
+          <p>• <strong>JewishGen Egypt Database &amp; JOWBR:</strong> דורש התחברות חינמית לחיפוש במפקדי קהיר/אלכסנדריה ובבית העלמין אל-בסאתין (שבו ככל הנראה קבורים אברהם ופלורה חביב).</p>
+          <p>• <strong>עמותת נבי דניאל (<code>nebidaniel.org</code>):</strong> מחזיקה רישומי לידה ונישואין מקוריים של קהילות קהיר ואלכסנדריה — הפנייה נעשית בטופס פרטני.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap">
+      <div class="section-header">
+        <h2>מפת דרכים: איך ממשיכים מכאן לדור 4–5?</h2>
+        <p>חמש פעולות ממוקדות שיכולות לפרוץ את "קיר הלבנים" במצרים, בצרפת ובלונדון.</p>
+      </div>
+      <div class="roadmap-grid">
+        <div class="folio-card">
+          <h3>1. ענף קהיר, חג'ז ועין שמר</h3>
+          <p>• <strong>ארכיון קיבוץ עין שמר:</strong> בקשת תיק חבר של משה ויוספינה מ"הגרעין המצרי" (1949–1953) — כולל כתובת מדויקת במצרים ותאריך עלייה.</p>
+          <p>• <strong>פנייה לניצה ברקוביץ (MyHeritage):</strong> המקור לענף חג'ז–מדג'ר; בירור שמו הפרטי של סבא רבא חג'ז ומוצא משפחת חג'ז בטורקיה (איזמיר/איסטנבול).</p>
+          <p>• <strong>עמותת נבי דניאל (<code>nebidaniel.org</code>):</strong> בקשת רישומי נישואין ולידה מקהיר עבור <code>Abraham Habib</code> + <code>Flora Hadjes/Hadjez</code> (סביב 1918–1927) ורישומי פטירה בבית העלמין אל-בסאתין.</p>
+        </div>
+
+        <div class="folio-card">
+          <h3>2. ענף אלכסנדריה (חסבאללה) ולונדון</h3>
+          <p>• <strong>איתור קבר אידה בחולון:</strong> אם ידועה שנת פטירה משוערת של אידה (לאחר 1972) או כתיב נוסף לשם משפחתה, נוכל לאתר את מצבתה ב-GraveZ ולגלות את שם אביה.</p>
+          <p>• <strong>נבי דניאל — אלכסנדריה:</strong> חיפוש רישום לידת <code>Josephine Hasaballah / Hassaballa</code> (24.3.1930) ונישואי <code>Farid &amp; Ida</code>.</p>
+          <p>• <strong>צוואת Daniel Albert Habib (לונדון, 2022):</strong> הזמנת העתק דיגיטלי ב-£1.50 מ-<code>probatesearch.service.gov.uk</code> (תיק <code>1680003007383622</code>) לאימות אשתו אסתר ונכדיו.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    הופק ונערך כחלק מפרויקט חקר השורשים המשפחתי של משפחת ברקאי–חביב · מקושר לאילן היוחסין המעודכן ב-GedcomQuery Pro (202 בני משפחה, 21 מקורות)
+  </footer>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      securityLevel: 'loose',
+      themeVariables: {
+        background: '#0E1626',
+        primaryColor: '#132038',
+        primaryTextColor: '#F0F6FC',
+        primaryBorderColor: '#38BDF8',
+        lineColor: '#38BDF8',
+        secondaryColor: '#0E1626',
+        tertiaryColor: '#0A1220',
+        clusterBkg: '#0B1322',
+        clusterBorder: 'rgba(56, 189, 248, 0.35)',
+        fontFamily: 'Heebo, sans-serif',
+        fontSize: '13px'
+      },
+      flowchart: {
+        curve: 'basis',
+        padding: 14,
+        nodeSpacing: 24,
+        rankSpacing: 36
+      }
+    });
+
+    const buttons = document.querySelectorAll('.filter-btn');
+    const rows = document.querySelectorAll('#relativesBody tr');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        rows.forEach(row => {
+          row.style.display = (filter === 'all' || row.dataset.branch === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
