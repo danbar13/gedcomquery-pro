@@ -544,6 +544,34 @@
       gap: 1.4rem;
     }
 
+    /* Copyable Letter Boxes */
+    .letter-box {
+      background: var(--surface-inset);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 10px;
+      padding: 1.25rem 1.4rem;
+      margin-top: 1rem;
+      white-space: pre-wrap;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--text-ice);
+    }
+
+    .letter-box.ltr {
+      direction: ltr;
+      text-align: left;
+    }
+
+    .letter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.5rem;
+    }
+
     code {
       background: rgba(56, 189, 248, 0.12);
       color: var(--accent-cyan);
@@ -593,11 +621,11 @@
       </a>
       <nav class="nav-links" aria-label="ניווט ראשי">
         <a href="#surnames">מקורות השמות</a>
+        <a href="#migration">המסע למצרים</a>
         <a href="#discoveries">סיפורים ותגליות</a>
         <a href="#tree">אילן 4 דורות</a>
         <a href="#relatives">בני משפחה ומקורות</a>
-        <a href="#audit">סריקת מאגרים</a>
-        <a href="#roadmap">המשך מחקר</a>
+        <a href="#letters">פניות לארכיונים</a>
       </nav>
       <div class="nav-actions">
         <a href="/" class="btn-sky">🌳 לאילן האינטראקטיבי</a>
@@ -679,6 +707,54 @@
           <p>
             השם <strong>נדיר ביותר בקרב יהודי מצרים</strong> (0 תוצאות ב-<code>farhi.org</code> ובמאגרים ספרדיים מקוונים). השילוב שלו עם השם הפרטי <strong>פריד</strong> באלכסנדריה מצביע ככל הנראה על שורשים מוסתערביים מקומיים עמוקים או זיקה לקהילה הקראית/המקומית במצרים.
           </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Migration & Deep Origins -->
+    <section id="migration">
+      <div class="section-header">
+        <h2>המסע ההיסטורי: מאיפה באו אבות המשפחה וכיצד הגיעו למצרים?</h2>
+        <p>שלושה זרמים יהודיים שונים שנפגשו בקהיר ובאלכסנדריה של סוף המאה ה-19 וראשית המאה ה-20 — וההסבר ההיסטורי לכל אחד מהם.</p>
+      </div>
+
+      <div class="stories-stack">
+        <article class="story-article featured">
+          <span class="story-kicker">הענף המתועד ביותר · 1492 ספרד → טורקיה העות'מאנית → קהיר (1899–1918)</span>
+          <h3 class="story-title">ענף חג'ז (Hadjes / Hadjez) ומדג'ר: גל ההגירה העות'מאני מטורקיה למצרים</h3>
+          <p>
+            מוצאה של אמו של משה (פלורה חג'ז, אחותה רחל ילידת טורקיה 1899 וסבתא רבא שרה ילידת טורקיה ~1870–1880) נעוץ ב<strong>קהילה הספרדית-עות'מאנית בטורקיה</strong> — צאצאי מגורשי ספרד (1492) דוברי הלאדינו ב<strong>איזמיר (סמירנה), איידין ואיסטנבול</strong>.
+          </p>
+          <ul>
+            <li><strong>אימות ארכיוני בטורקיה ובמצרים:</strong> במאגר הנישואין של קהילת <strong>איזמיר (1820–1933)</strong> ב-<code>SephardicGen</code> (מתוך פנקסי סוליטריאו) מתועדת משפחת <code>HADJEZ</code> לאורך המאה ה-19; בספרו של אברהם גלנטה (<em>Histoire des Juifs de Turquie</em>) בולט <strong>ד"ר יצחק פאשה חג'ז</strong> (1840–1903), יליד איזמיר וגנרל-רופא בצבא העות'מאני. במדריך מצרים של <strong>1941</strong> (<code>1941 Egypt Directory</code>) רשומים כבר חמישה בתי אב של <code>Hadjes</code> במצרים (<code>Albert, Edouard, Levi Marco, Sam J., Victor Hadjes</code>), ו-<code>Rebecca Hadjes</code> אצל מוריס פרג'ון (1938).</li>
+            <li><strong>חלון ההגירה המדויק (1899–1918):</strong> רחל נולדה בטורקיה ב-<strong>1899</strong>, ואילו פלורה ילדה את קלרה ב-<strong>1919</strong> (ואת משה בקהיר ב-1927). המשפחה עקרה מטורקיה למצרים על רקע המשבר הכלכלי באנטוליה, מלחמות הבלקן (1912–1913) ומלחמת העולם הראשונה (1914–1918) — אל מול השגשוג הכלכלי של מצרים לאחר פתיחת תעלת סואץ (1869) והקמת פרבר היוקרה <strong>הליופוליס</strong> (1905).</li>
+            <li><strong>ומשפחת מדג'ר (בעלה של רחל):</strong> פירוש השם <em>מדג'ר</em> בטורקית ובערבית הוא <strong>"הונגרי" (Magyar)</strong> — משפחות יהודיות שהגיעו מהונגריה לאימפריה העות'מאנית במאה ה-16, התמזגו בקהילה הספרדית והגיעו לקהיר והליופוליס במאה ה-19.</li>
+          </ul>
+        </article>
+
+        <article class="story-article">
+          <span class="story-kicker">שני מסלולים אפשריים · ספרד/גליפולי או חלב/קהיר</span>
+          <h3 class="story-title">ענף חביב (Habib): ספרדי-עות'מאני מול חלבי-מוסתערבי</h3>
+          <p>
+            לגבי אבותיו של <strong>אברהם חביב</strong> בקהיר לפני המאה ה-20, המחקר ההיסטורי מצביע על שני מסלולי מוצא עיקריים:
+          </p>
+          <ul>
+            <li><strong>מסלול א' — ספרדי-עות'מאני ("אבן חביב" / "בן חביב") [הסביר ביותר]:</strong> צאצאי מגורשי ספרד ופורטוגל (1492/1497) שישבו ב<strong>גליפולי</strong> (שם כיהנו רבני בן חביב דורות רבים — <code>gallipoli.org.il</code>), <strong>סלוניקי, איזמיר וירושלים</strong> ונדדו למצרים במאה ה-19. תומכים בכך נישואי אברהם לפלורה חג'ז (ילידת טורקיה), השמות הפרטיים האירופיים-ספרדיים של ילדיו (קלרה/קלרט, דניאל, פלורה, משה), ונישואי בתו קלרה למשפחת <strong>ביג'ו (Bigio)</strong> הספרדית-חלבית-מצרית.</li>
+            <li><strong>מסלול ב' — הגירה מחלב/דמשק או מוסתערבים בקהיר:</strong> גל ההגירה הגדול של יהודי חלב ודמשק למצרים במאה ה-19 (בעקבות רעידת האדמה בחלב 1822 ועלילת דמשק 1840 — מקורות: <em>Avotaynu</em>, <code>aleppojews.co.il</code>), לצד הקהילה המוסתערבית הוותיקה של קהיר.</li>
+          </ul>
+        </article>
+
+        <article class="story-article">
+          <span class="story-kicker">התעלומה המרתקת ביותר · אלכסנדריה</span>
+          <h3 class="story-title">ענף חסבאללה (Hasaballah): מוסתערבים, דלתא הנילוס או לבנט?</h3>
+          <p>
+            השם <strong>חסבאללה (<code>حسب الله</code> — "ה' מספיק לי")</strong> כמעט אינו מופיע כלל במאגרים הספרדיים הקלאסיים של יהודי מצרים (<code>farhi.org</code>, <code>sephardicgen.com</code>). נדירותו מצביעה על אחד משלושה שורשים מרתקים:
+          </p>
+          <ul>
+            <li><strong>יהודים מוסתערבים ותיקים (ילידי מצרים מדורי-דורות):</strong> יהודים שחיו במצרים עוד לפני גירוש ספרד, דיברו ערבית-מצרית ועברו במחצית השנייה של המאה ה-19 מעיירות הדלתא (טנטא, מנצורה, דמנהור) אל <strong>אלכסנדריה</strong> הצומחת (שאוכלוסייתה היהודית זינקה מ-~4,000 ב-1882 ל-~30,000 ב-1930).</li>
+            <li><strong>זיקה לקהילה הקראית במצרים:</strong> אצל היהודים הקראים במצרים שמות פרטיים ערביים כמו <strong>פריד</strong> ושמות משפחה ערביים-מקומיים היו שכיחים בהרבה.</li>
+            <li><strong>משפחה לבנטינית (סוריה/לבנון/צפת):</strong> שמות תיאופוריים המסתיימים ב"אללה" הגיעו לאלכסנדריה גם עם סוחרים יהודים מהלבנט במאה ה-19.</li>
+          </ul>
         </article>
       </div>
     </section>
@@ -1098,6 +1174,72 @@ flowchart TD
       </div>
     </section>
 
+    <!-- Ready-to-Send Letters -->
+    <section id="letters">
+      <div class="section-header">
+        <h2>מכתבי פנייה מוכנים לשליחה לארכיונים</h2>
+        <p>לחצו על "העתקת נוסח" ושלחו ישירות לעמותת נבי דניאל (מרשמי קהיר ואלכסנדריה) או לארכיון קיבוץ עין שמר.</p>
+      </div>
+
+      <div class="stories-stack">
+        <article class="folio-card">
+          <div class="letter-header">
+            <h3>1. פנייה באנגלית/צרפתית לעמותת נבי דניאל (<code>nebidaniel.org</code>)</h3>
+            <button type="button" class="btn-sky" onclick="copyLetter('letterNebi', this)">📋 העתקת נוסח</button>
+          </div>
+          <div class="folio-meta">מיועד לשליחה דרך טופס יצירת הקשר / רישומי הקהילה באתר <strong>nebidaniel.org</strong> (חיפוש דורות 4–5 בקהיר ובאלכסנדריה)</div>
+          <div id="letterNebi" class="letter-box ltr">Subject: Genealogical Registry Inquiry – HABIB, HADJES/HADJEZ (Cairo) &amp; HASABALLAH (Alexandria)
+
+Dear Nebi Daniel Association Archives Team,
+
+I am researching my family's Jewish roots in Cairo and Alexandria and would be deeply grateful for any assistance in locating civil or religious vital records (births, marriages, or deaths) for the following ancestors, in order to identify their parents and earlier generations:
+
+1. CAIRO – HABIB &amp; HADJES / HADJEZ Family:
+• Father: Abraham HABIB (lived and passed away in Cairo, Egypt)
+• Mother: Flora HADJES / HADJEZ / HAGEZ (lived and passed away in Cairo; sister of Rachel HADJES, born 1899 in Turkey, who married Abraham MADJAR, born 1897 in Heliopolis)
+• Known children born in Cairo:
+  - Clara ("Clairette") HABIB, born 1919 (later married BIGIO)
+  - Moshe (Moussa / Moïse) HABIB, born 1927 (detained in El-Tor in 1948, later immigrated to Israel)
+  - Daniel (Albert?) HABIB (later moved to London, UK)
+→ Seeking: Marriage record of Abraham HABIB &amp; Flora HADJES (c. 1915–1925, Cairo), birth records of their children, and any burial records in Bassatine Cemetery showing their fathers' names and places of origin.
+
+2. ALEXANDRIA – HASABALLAH / HASSABALLA Family:
+• Father: Farid HASABALLAH / HASSABALLA (Alexandria)
+• Mother: Ida HASABALLAH (later immigrated to Israel c. 1972 via the Red Cross)
+• Daughter: Josephine ("Chouchou") HASABALLAH, born 24 March 1930 in Alexandria (later married Moshe HABIB in Israel)
+→ Seeking: Birth record of Josephine HASABALLAH (24 March 1930, Alexandria) and marriage record of Farid &amp; Ida HASABALLAH, including their parents' names and family origin.
+
+Thank you very much for preserving the heritage of Egyptian Jewry and for any guidance or archival leads you can share.
+
+Warm regards,
+Danny &amp; Ariela Barkai (née Habib)
+Israel</div>
+        </article>
+
+        <article class="folio-card">
+          <div class="letter-header">
+            <h3>2. פנייה בעברית לארכיון קיבוץ עין שמר</h3>
+            <button type="button" class="btn-sky" onclick="copyLetter('letterEinShemer', this)">📋 העתקת נוסח</button>
+          </div>
+          <div class="folio-meta">מיועד לפנייה לארכיון ההיסטורי של קיבוץ עין שמר (<code>ein-shemer.com</code>) לאיתור תיקי החבר של "הגרעין המצרי" (1949–1953)</div>
+          <div id="letterEinShemer" class="letter-box">הנדון: בקשה לעיון בחומר ארכיוני – משה ויוספינה ("שושו") חביב, הגרעין המצרי (1949–1953)
+
+שלום רב לצוות ארכיון קיבוץ עין שמר,
+
+אנו עורכים בימים אלה מחקר שורשים משפחתי מעמיק על הוריה של אשתי, אריאלה ברקאי (לבית חביב, ילידת 11.9.1953):
+• משה חביב ז"ל (נולד בקהיר ב-1927, נפטר ב-2006) – פעיל ציוני במצרים ואסיר ציון במחנה א-טור (1948–1949), שעלה לקיבוץ עין שמר במסגרת הגרעין המצרי של השומר הצעיר.
+• יוספינה ("שושו") חביב לבית חסבאללה ז"ל (נולדה במצרים ב-24.3.1930, כנראה באלכסנדריה, נפטרה ב-2014) – עלתה אף היא לקיבוץ עין שמר, ושם נישאו השניים בסביבות 1952.
+
+נשמח מאוד לבדוק אם שמורים בארכיון הקיבוץ תיקי חבר, כרטיסיות קליטה, רשימות שמות של "הגרעין המצרי" (1949–1953), תמונות או אזכורים בעלוני הקיבוץ לגבי משה ויוספינה (שושו) חביב — ובמיוחד פרטים כגון תאריך העלייה המדויק, הכתובת/העיר במצרים או שמות הוריהם.
+
+נודה לכם מאוד על כל סיוע או הכוונה!
+
+בברכה רבה,
+דן ואריאלה ברקאי</div>
+        </article>
+      </div>
+    </section>
+
     <!-- Live Database Audit -->
     <section id="audit">
       <div class="section-header">
@@ -1190,6 +1332,14 @@ flowchart TD
         });
       });
     });
+    function copyLetter(id, btn) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = '✅ הועתק ללוח!';
+        setTimeout(() => { btn.textContent = prev; }, 2200);
+      });
+    }
   </script>
 </body>
 </html>
